@@ -1,0 +1,3 @@
+Generating 3 peptide embeddings with esm2_t33_650M_UR50D on cpu.
+Batch 1/1 saved.
+Embeddings saved to results/embedder_verification/standalone

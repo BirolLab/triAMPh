@@ -1,0 +1,76 @@
+{
+  "test_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/test.csv",
+  "test_csv_sha256": "108b175f15587f6f90ac4b23a9dc6ca95d5d8c49ad24ea1c0e376cc763472ccb",
+  "rows": 6171,
+  "unique_pairs": 6171,
+  "unique_peptides": 2142,
+  "unique_pathogens": 18,
+  "old_source": "/tmp/triamph-src-before-cleanup/XGBoost/test_XGBoost.py",
+  "old_source_sha256": "ce80c23cc4618b581677ed9006c6c2c2032177e272c048c977d30f75712bf222",
+  "new_sources_sha256": {
+    "/projects/amp/triAMPh/triAMPh/src/classical.py": "7723399872da0542e07d658ff2934083380ed6235f0972dbbff13f90d56f2cf2",
+    "/projects/amp/triAMPh/triAMPh/src/utils.py": "27a18d10a4619c34f2c2213f58512df215d22a0f4fc9c4af8390d43dbab77c54"
+  },
+  "executed_original_block_sha256": "25c42485046fab0db0eec7a7c8d657f672d7e2f18ceb09259de1f86be3f78c80",
+  "library_versions": {
+    "python": "3.10.14",
+    "numpy": "2.2.6",
+    "pandas": "2.2.2",
+    "sklearn": "1.6.1",
+    "xgboost": "2.1.4"
+  },
+  "device": "cpu",
+  "thread_limit": 1,
+  "adaptations": [
+    "Use current bundled test CSV, embedding directories, and selected checkpoint paths.",
+    "Execute original test feature preparation and selected-model predict_proba rather than the original full sweep/other datasets.",
+    "Unused training/validation/Peptaid tables are empty; their embeddings do not contribute to any test pair.",
+    "Change only genome-array row allocation from 18 to 24, because the supplied directory now includes six additional pathogens. All pooling and merging code remains literal original source.",
+    "Capture the new implementation probabilities before CSV serialization; the actual new CLI main and save_predictions execute."
+  ],
+  "old_unadapted_genome_allocation_failure": "index 18 is out of bounds for axis 0 with size 18",
+  "genome_files_in_directory": 24,
+  "feature_comparison": {
+    "old_dtype": "float64",
+    "new_dtype": "float32",
+    "old_shape": [
+      6171,
+      1792
+    ],
+    "new_shape": [
+      6171,
+      1792
+    ],
+    "aligned_values_exactly_equal": true,
+    "max_absolute_difference": 0.0,
+    "nonidentical_values": 0
+  },
+  "same_test_labels_after_key_alignment": true,
+  "pair_coverage_exact": true,
+  "embedding_inputs_manifest_sha256": "7ea38c85c66aa1436162085dd628b11bde0069e731ac4c4062d2c4aaf46664fa",
+  "model": "SVM",
+  "checkpoint": "/projects/amp/triAMPh/triAMPh/data/weights/SVM.pkl",
+  "checkpoint_sha256": "ac2ef9aab6c47b22daa9534e8db856cc941ec7bddb3692938623fa0596010b84",
+  "threshold": 0.5,
+  "probability_absolute_tolerance": 1e-06,
+  "exact_probability_matches": 6171,
+  "exact_probabilities_equal": true,
+  "all_probabilities_within_tolerance": true,
+  "max_absolute_probability_difference": 0.0,
+  "mean_absolute_probability_difference": 0.0,
+  "class_disagreements": 0,
+  "old_macro_f1": 0.6881762958792922,
+  "new_macro_f1": 0.6881762958792922,
+  "old_macro_f1_percent": 68.81762958792922,
+  "new_macro_f1_percent": 68.81762958792922,
+  "macro_f1_difference": 0.0,
+  "old_output_order_matches_new": true,
+  "warnings": [
+    "Trying to unpickle estimator SVC from version 1.6.0 when using version 1.6.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+  ],
+  "archived_old_sources": {
+    "/projects/amp/triAMPh/triAMPh/results/implementation_comparison/SVM/reference_source/test_XGBoost.py": "ce80c23cc4618b581677ed9006c6c2c2032177e272c048c977d30f75712bf222",
+    "/projects/amp/triAMPh/triAMPh/results/implementation_comparison/SVM/reference_source/train_XGBoost.py": "ce80c23cc4618b581677ed9006c6c2c2032177e272c048c977d30f75712bf222"
+  },
+  "saved_arrays_and_pair_csv_reverified": true
+}

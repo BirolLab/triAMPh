@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "model": "Ensemble",
+  "feature_order": [
+    "xgboost",
+    "mlp",
+    "hlp"
+  ],
+  "base_models": {
+    "xgboost": {
+      "weights": "../../../data/weights/XGBoost.json",
+      "sha256": "6353e8e38a6842993d26e5a73b9d05acde54417667f9b37e467294f6c1e40195",
+      "configuration": {
+        "model": "XGBoost",
+        "prot_emb_size": 1280,
+        "gen_emb_size": 512,
+        "parameters": {}
+      }
+    },
+    "mlp": {
+      "weights": "../../../data/weights/MLP.pth",
+      "sha256": "a50a7413155ed77a08fb06353c5a0769f4b0d103dbe0c7131b3e74de998912fa",
+      "configuration": {
+        "model": "MLP",
+        "prot_emb_size": 1280,
+        "gen_emb_size": 512,
+        "parameters": {
+          "divisor": 2
+        }
+      }
+    },
+    "hlp": {
+      "weights": "../../../data/weights/HLP.pth",
+      "sha256": "86b103556e8100a8cb6ad437cbb2cd5b68daede25023b6c764b72b3516218f21",
+      "configuration": {
+        "model": "HLP",
+        "prot_emb_size": 1280,
+        "gen_emb_size": 512,
+        "parameters": {
+          "meta_paths": [
+            [
+              "is_active",
+              "is_similar_g"
+            ],
+            [
+              "is_susceptable",
+              "is_similar_p"
+            ],
+            [
+              "is_similar_p",
+              "is_active"
+            ],
+            [
+              "is_similar_g",
+              "is_susceptable"
+            ],
+            [
+              "is_active",
+              "is_susceptable"
+            ],
+            [
+              "is_susceptable",
+              "is_active"
+            ]
+          ],
+          "han_in_size": 256,
+          "han_hidden_size": 64,
+          "han_num_heads": 4,
+          "han_dropout": 0.5,
+          "sem_att_size": 128,
+          "p_percentile": 15.0,
+          "g_percentile": 30.0,
+          "add_self_embeddings": false,
+          "add_self_loops": true
+        }
+      },
+      "projector_weights": "../../../data/weights/HLP_projection_matrices.pth",
+      "projector_sha256": "221169802022925dabe72415db2fa5166fa28b31203d65cc05d7b6e06a1f5ebc"
+    }
+  },
+  "meta_parameters": {
+    "C": 0.01,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 100,
+    "multi_class": "deprecated",
+    "n_jobs": -1,
+    "penalty": "l2",
+    "random_state": 0,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "sklearn_version": "1.6.1",
+  "calibration_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/validation.csv",
+  "calibration_message_passing_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/message_passing_edges/mp_validation.csv",
+  "training_scope": "Only the logistic-regression meta-learner is fitted; base checkpoints are frozen."
+}

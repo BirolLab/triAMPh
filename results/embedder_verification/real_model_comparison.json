@@ -1,0 +1,38 @@
+{
+  "model": "esm2_t33_650M_UR50D",
+  "layer": 33,
+  "device": "cpu",
+  "reference": "Original extract.py --include per_tok --repr_layers 33, then representations[33] saved as NumPy",
+  "sequences": [
+    {
+      "label": "3178.0",
+      "shape": [
+        20,
+        1280
+      ],
+      "dtype": "float32",
+      "exactly_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "label": "peptide short header",
+      "shape": [
+        15,
+        1280
+      ],
+      "dtype": "float32",
+      "exactly_equal": true,
+      "maximum_absolute_difference": 0.0
+    },
+    {
+      "label": "peptide_long",
+      "shape": [
+        23,
+        1280
+      ],
+      "dtype": "float32",
+      "exactly_equal": true,
+      "maximum_absolute_difference": 0.0
+    }
+  ]
+}

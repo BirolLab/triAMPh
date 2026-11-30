@@ -1,0 +1,61 @@
+{
+  "model": "MLP",
+  "test_pairs": 6171,
+  "old_output_pairs": 6171,
+  "new_output_pairs": 6171,
+  "unique_pairs": 6171,
+  "pathogens": 18,
+  "pair_coverage_identical": true,
+  "labels_identical": true,
+  "probabilities_bitwise_identical": true,
+  "max_absolute_probability_difference": 0.0,
+  "mean_absolute_probability_difference": 0.0,
+  "probabilities_equal_at_absolute_tolerance_1e_6": true,
+  "class_disagreements_at_threshold_0_5": 0,
+  "old_macro_f1": 0.7400553337951669,
+  "new_macro_f1": 0.7400553337951669,
+  "macro_f1_difference": 0.0,
+  "old_seconds": 8.286175064742565,
+  "new_seconds": 1.4075791724026203,
+  "settings": {
+    "device": "cpu",
+    "torch_threads": 1,
+    "batch_size": 32,
+    "divisor": 2,
+    "peptide_dim": 1280,
+    "genome_dim": 512
+  },
+  "versions": {
+    "python": "3.10.14",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.2.6",
+    "pandas": "2.2.2",
+    "sklearn": "1.6.1"
+  },
+  "inputs": {
+    "test_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/test.csv",
+    "test_csv_sha256": "108b175f15587f6f90ac4b23a9dc6ca95d5d8c49ad24ea1c0e376cc763472ccb",
+    "checkpoint": "/projects/amp/triAMPh/triAMPh/data/weights/MLP.pth",
+    "checkpoint_sha256": "a50a7413155ed77a08fb06353c5a0769f4b0d103dbe0c7131b3e74de998912fa",
+    "embedding_inventory_sha256": "9f93a19cf64e5e4176dc2f8e61e190f2103cad5716f7397b2dbed63b9d55311c"
+  },
+  "source_sha256": {
+    "/tmp/triamph-src-before-cleanup/MLP/model.py": "ab30409de405fb187a80329e68452a2cefe964c6f9707966445204230b53bbf8",
+    "/tmp/triamph-src-before-cleanup/MLP/dataset.py": "9b81724c2567aa09e78413e7e7ceed9b1d2dbf57d0823522fa15bb0602341822",
+    "/tmp/triamph-src-before-cleanup/MLP/test.py": "86803f29e655f8123b663107124cfab859636744e09b8e5b54660493c1023f42",
+    "/projects/amp/triAMPh/triAMPh/src/MLP/model.py": "dbb17c41190cce8d58eeb945521194458283335bdc0a2c61b55a05f08a0041d6",
+    "/projects/amp/triAMPh/triAMPh/src/MLP/cli.py": "a977a205cb23533b05f6692c75ba814f16f16f223eb51b1d50657c02db19e418",
+    "/projects/amp/triAMPh/triAMPh/src/utils.py": "27a18d10a4619c34f2c2213f58512df215d22a0f4fc9c4af8390d43dbab77c54"
+  },
+  "adapters": [
+    "Historical model.py and dataset.py imported unchanged by file path to avoid broken old package/CLI imports.",
+    "Historical test_MLP forward loop reproduced with batch_size=32, shuffle=False, and pin_memory=True; explicit CPU and selected input/checkpoint paths. num_workers=0 instead of 4 because worker socket sharing is forbidden here; samples and batch boundaries remain identical.",
+    "Historical function only printed metrics, so probabilities and labels were captured by the harness using the same forward and sigmoid operations.",
+    "New actual CLI main(test) invoked; its output writer additionally captured raw float32 probabilities before CSV serialization.",
+    "Comparisons align ID, Pathogens, and occurrence index; MacroF1 independently calculated with sklearn on each pathogen then averaged."
+  ],
+  "limitations": [
+    "Same-checkpoint inference equivalence only; this does not compare training trajectories or GPUs."
+  ],
+  "archived_old_source_directory": "/projects/amp/triAMPh/triAMPh/results/implementation_comparison/MLP/reference_source"
+}

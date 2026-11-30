@@ -1,0 +1,164 @@
+{
+  "model": "xgboost+mlp+han",
+  "threshold": 0.5,
+  "bootstrap": 5000,
+  "decision_rule": "score > threshold",
+  "seed": 20261129,
+  "correlation_monte_carlo_permutations": 199999,
+  "regression_species_bootstrap_seed": 20261131,
+  "bootstrap_scheme": "peptide ID, joint dataset-membership strata; batch size 200",
+  "simultaneous_interval_method": "95% max-absolute-standardized-deviation bootstrap; bounded to parameter space",
+  "simultaneous_families": {
+    "species_auroc": {
+      "size": 25,
+      "critical_value": 3.1974034552989874
+    },
+    "observed_and_predicted_rate_shifts": {
+      "size": 14,
+      "critical_value": 2.8704171630517736
+    }
+  },
+  "correlation_adjustment": "Holm across 8 correlations in the main and supplementary figures",
+  "regression_bands": "pointwise 95% species-pairs bootstrap mean-fit intervals",
+  "loss_intervals": "pointwise 95% peptide-cluster bootstrap percentile intervals",
+  "heatmap": {
+    "figure": "supplementary panel A",
+    "metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1",
+      "mcc",
+      "auroc",
+      "average_precision"
+    ],
+    "estimates": "per-species point estimates",
+    "f1_definition": "positive-class binary F1",
+    "display_units": "percent for all metrics; MCC ranges from -100% to 100%",
+    "color_scale_percent": [
+      -100,
+      100
+    ],
+    "cell_labels": "one decimal place, without percent signs",
+    "missing_species": "gray cells with dashes; not zero scores"
+  },
+  "models_and_learning_frequencies": "fixed; intervals quantify evaluation-sample uncertainty",
+  "union_peptides": 2812,
+  "membership_strata": [
+    {
+      "n_peptides": 2122,
+      "membership": [
+        "Test"
+      ]
+    },
+    {
+      "n_peptides": 670,
+      "membership": [
+        "In-house"
+      ]
+    },
+    {
+      "n_peptides": 20,
+      "membership": [
+        "Test",
+        "In-house"
+      ]
+    }
+  ],
+  "data_checks": {
+    "labels_and_species_order_verified": true,
+    "unique_peptide_species_pairs": true,
+    "one_to_one_sequence_ID_mapping": true,
+    "disjoint_supervised_split_IDs": true
+  },
+  "datasets": {
+    "Test": {
+      "pairs": 6171,
+      "peptides": 2142,
+      "species": 18
+    },
+    "In-house": {
+      "pairs": 3076,
+      "peptides": 690,
+      "species": 7
+    }
+  },
+  "packages": {
+    "numpy": "2.2.6",
+    "pandas": "2.2.2",
+    "scipy": "1.14.0",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1"
+  },
+  "script_sha256": "541f8dab5af7443914488bc09cb7df87de53af5da7a1e02173762eb263155db6",
+  "inputs": [
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/train.csv",
+      "sha256": "0d16dfb06411c0e8f82bc121056fb89de37585d5ffbd33edea1e52c9a9838146"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/validation.csv",
+      "sha256": "47962383d2a28d683068675ede96fe10ab6c00a4e97ba76e1271692a7839c3f5"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/test.csv",
+      "sha256": "108b175f15587f6f90ac4b23a9dc6ca95d5d8c49ad24ea1c0e376cc763472ccb"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/positive_inhouse.csv",
+      "sha256": "6837eaa88e63002533907ebd8d68393c89868cfefd3f75c8268d1e47bc491314"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/negative_inhouse.csv",
+      "sha256": "6a8913c58510761a953b0a8dfb0df2cacf7bde7cc937ea998f858c0d6c8a9a83"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/positive.csv",
+      "sha256": "e8878a6b6fd718838de785a6cacea66d1fae21b4fc31bbcaf3b58a632baa3fad"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/csvs/negative.csv",
+      "sha256": "1ca9b769d901fcb1fb5606f30b51f03454a17a6561e67585d5e468e056c05a97"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_test_labels.npy",
+      "sha256": "eb983dcdc4e6f762ec5e94a2dc7bd01d067804a1782358f8285fee831397ea9a"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_test_pathogens.npy",
+      "sha256": "48e5403b7fc2e9b4c33e60fbf39630a9b553df2f1608abdcda0163dec8ba2eb3"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_test_xgboost+mlp+han.npy",
+      "sha256": "608d35c45b1fc7cfad5dd7f0fdce9ffdac41f949be4fd571709b37d04abf912e"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_inhouse_labels.npy",
+      "sha256": "2e6f4bece9c27a20a1567ca8749a5088071cafab4f9c7e4fdf8882e29c91a929"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_inhouse_pathogens.npy",
+      "sha256": "900296cacfcc172d528c151893153cc67bb789fb86e472f2e4072f283ed44b80"
+    },
+    {
+      "path": "/projects/amp/triAMPh/triAMPh/data/predictions/inductive_inhouse_xgboost+mlp+han.npy",
+      "sha256": "04a0acbe4f0f56c096d7aee1727fb78225b90712a86d3efc903b9573769507a7"
+    }
+  ],
+  "tables": {
+    "species_metrics": 25,
+    "baseline_metrics": 6,
+    "rate_shifts": 14,
+    "heatmap_metrics": 25,
+    "correlation_tests": 8,
+    "regression_bands": 800
+  },
+  "figures": [
+    "species_performance_multipanel.png",
+    "species_performance_multipanel.pdf",
+    "species_performance_multipanel.svg",
+    "species_performance_supplementary.png",
+    "species_performance_supplementary.pdf",
+    "species_performance_supplementary.svg"
+  ]
+}

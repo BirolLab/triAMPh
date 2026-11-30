@@ -1,0 +1,11 @@
+{
+  "Accuracy": 0.7433155080213903,
+  "Precision": 0.7199259716224553,
+  "Recall": 0.7754152823920266,
+  "F1": 0.746641074856046,
+  "MacroF1": 0.7400553337951669,
+  "MCC": 0.4886472066055708,
+  "AUROC": 0.8212598309336905,
+  "AVP": 0.8120767951304093
+}
+Predictions saved to /projects/amp/triAMPh/triAMPh/results/prepublication_audit/MLP/test_predictions.csv

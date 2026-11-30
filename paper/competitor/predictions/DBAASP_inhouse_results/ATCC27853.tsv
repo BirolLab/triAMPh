@@ -1,0 +1,16 @@
+ID	Strain Type	Class	Predictive value
+ArTh1	Pseudomonas aeruginosa ATCC 27853	Active	0.997
+20373.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.999
+LoGi1	Pseudomonas aeruginosa ATCC 27853	Active	1
+LySt1	Pseudomonas aeruginosa ATCC 27853	Active	0.966
+20376.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.705
+20384.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.998
+20395.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.998
+20401.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.998
+20403.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.997
+20453.0	Pseudomonas aeruginosa ATCC 27853	Not Active	1
+TaCu1	Pseudomonas aeruginosa ATCC 27853	Not Active	0.966
+20325.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.859
+20324.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.956
+20407.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.996
+20316.0	Pseudomonas aeruginosa ATCC 27853	Not Active	0.997

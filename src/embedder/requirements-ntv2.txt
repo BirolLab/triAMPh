@@ -1,0 +1,6 @@
+# NTv2-era source and CPU dependencies for the original genome embedding workflow.
+jax[cpu]==0.4.30
+dm-haiku==0.0.13
+huggingface-hub==0.26.5
+biopython==1.84
+nucleotide-transformer @ https://github.com/instadeepai/nucleotide-transformer/archive/35e25b62bf90f0977abece66a590cd3497de873d.zip

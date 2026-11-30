@@ -1,0 +1,96 @@
+{
+  "comparison": "Pre-cleanup versus cleaned-up standalone inference with the same selected checkpoints",
+  "outcome": "All 6171 classifications and every per-pathogen F1 agree for all four models. MLP, XGBoost and SVM probabilities are exactly identical; HLP differs by at most 1.1920928955078125e-7.",
+  "test_pairs": 6171,
+  "pathogens": 18,
+  "threshold": 0.5,
+  "probability_absolute_tolerance": 1e-06,
+  "test_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/supervision_edges/test.csv",
+  "test_csv_sha256": "108b175f15587f6f90ac4b23a9dc6ca95d5d8c49ad24ea1c0e376cc763472ccb",
+  "hlp_message_passing_csv": "/projects/amp/triAMPh/triAMPh/data/csvs/message_passing_edges/mp_test.csv",
+  "selected_checkpoint_verification": "checkpoint_verification.json",
+  "model_results": [
+    {
+      "Model": "MLP",
+      "TestPairs": 6171,
+      "OldMacroF1Percent": 74.00553337951669,
+      "NewMacroF1Percent": 74.00553337951669,
+      "ChangedClassifications": 0,
+      "MaxAbsoluteProbabilityDifference": 0.0,
+      "MeanAbsoluteProbabilityDifference": 0.0,
+      "ProbabilitiesExactlyEqual": true,
+      "ProbabilitiesWithin1e_6": true,
+      "DetailFile": "MLP/summary.json",
+      "PairComparisonFile": "MLP/pair_comparison.csv"
+    },
+    {
+      "Model": "XGBoost",
+      "TestPairs": 6171,
+      "OldMacroF1Percent": 74.45467240511478,
+      "NewMacroF1Percent": 74.45467240511478,
+      "ChangedClassifications": 0,
+      "MaxAbsoluteProbabilityDifference": 0.0,
+      "MeanAbsoluteProbabilityDifference": 0.0,
+      "ProbabilitiesExactlyEqual": true,
+      "ProbabilitiesWithin1e_6": true,
+      "DetailFile": "XGBoost/summary.json",
+      "PairComparisonFile": "XGBoost/pair_comparison.csv"
+    },
+    {
+      "Model": "SVM",
+      "TestPairs": 6171,
+      "OldMacroF1Percent": 68.81762958792922,
+      "NewMacroF1Percent": 68.81762958792922,
+      "ChangedClassifications": 0,
+      "MaxAbsoluteProbabilityDifference": 0.0,
+      "MeanAbsoluteProbabilityDifference": 0.0,
+      "ProbabilitiesExactlyEqual": true,
+      "ProbabilitiesWithin1e_6": true,
+      "DetailFile": "SVM/summary.json",
+      "PairComparisonFile": "SVM/pair_comparison.csv"
+    },
+    {
+      "Model": "HLP",
+      "TestPairs": 6171,
+      "OldMacroF1Percent": 75.5077624558034,
+      "NewMacroF1Percent": 75.5077624558034,
+      "ChangedClassifications": 0,
+      "MaxAbsoluteProbabilityDifference": 1.1920928955078125e-07,
+      "MeanAbsoluteProbabilityDifference": 1.0616262386768955e-08,
+      "ProbabilitiesExactlyEqual": false,
+      "ProbabilitiesWithin1e_6": true,
+      "DetailFile": "HLP/summary.json",
+      "PairComparisonFile": "HLP/pair_comparison.csv"
+    }
+  ],
+  "independent_checks": {
+    "pair_coverage_labels_and_thresholds_rechecked": true,
+    "macro_f1_recomputed_from_saved_pair_predictions": true,
+    "all_72_per_pathogen_f1_values_identical": true,
+    "all_scores_match_paper_test_summary_when_rounded_to_two_decimals": true,
+    "source_files_unchanged_since_each_run": true
+  },
+  "methodology": [
+    "Both implementations used identical test rows, embeddings, selected weight bytes, and CPU library versions; no weights were retrained.",
+    "Pair predictions were aligned by ID and Pathogens (and duplicate occurrence where applicable); this test split has no duplicate pairs.",
+    "MacroF1 was independently recomputed as unweighted mean binary positive-class F1 across the 18 pathogens at probability threshold 0.5.",
+    "Historical computational code was executed through documented compatibility adapters because the old command entry points use historical paths/imports and some unsupported logging syntax.",
+    "Classical old loader genome allocation expanded from 18 to 24 for the current directory; literal original pooling/merge/feature extraction retained. Test feature values verified exactly equal.",
+    "MLP original loader used sequential loading instead of four workers because worker sockets are restricted; batches and sample order were unchanged.",
+    "HLP historical parameters came independently from the selected run log; default parameters and copied epoch-778 model/projector checkpoints verified against the originals.",
+    "HLP old torch mean and new NumPy mean differ slightly numerically; active message edges match exactly, and two peptide-similarity edges differ. Observed probability differences remain below 1.2e-7 with no class or F1 changes."
+  ],
+  "scope_limits": [
+    "Applies to complete bundled test-set inference with these selected weights and this CPU runtime.",
+    "Does not compare training trajectories, GPU execution, or other datasets."
+  ],
+  "runtime_versions": {
+    "python": "3.10.14",
+    "numpy": "2.2.6",
+    "pandas": "2.2.2",
+    "torch": "2.6.0+cu124 (CPU execution)",
+    "dgl": "1.1.3",
+    "sklearn": "1.6.1",
+    "xgboost": "2.1.4"
+  }
+}

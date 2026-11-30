@@ -1,0 +1,25 @@
+{
+  "documents": 6,
+  "local_links": 18,
+  "anchors": 6,
+  "images": 2,
+  "fenced_model_commands": 37,
+  "inline_model_commands": 9,
+  "checked_default_input_paths": 132,
+  "intentional_placeholders": [
+    "calibration.csv",
+    "calibration_context.csv",
+    "context.csv",
+    "queries.csv"
+  ],
+  "generated_input_paths": [
+    "results/HLP/HLP.pth",
+    "results/HLP/HLP_projection_matrices.pth",
+    "results/MLP/MLP.pth",
+    "results/SVM/SVM.pkl",
+    "results/XGBoost/XGBoost.json",
+    "results/ensemble/metalearner.pickle"
+  ],
+  "errors": [],
+  "help_invocations": 32
+}

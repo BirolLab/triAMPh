@@ -1,0 +1,23 @@
+{
+  "rows": 6171,
+  "pathogens": 18,
+  "base_probabilities_match_verified_standalone_outputs": true,
+  "feature_order": [
+    "XGBoost",
+    "MLP",
+    "HLP"
+  ],
+  "ensemble_matches_independent_saved_meta_learner_application": true,
+  "maximum_csv_probability_difference": 8.326672684688674e-17,
+  "changed_classifications": 0,
+  "test_metrics": {
+    "Accuracy": 0.7791281801976989,
+    "Precision": 0.7860368183397013,
+    "Recall": 0.751827242524917,
+    "F1": 0.7685515367634573,
+    "MacroF1": 0.7597624066449028,
+    "MCC": 0.5580365898809198,
+    "AUROC": 0.8643847724709682,
+    "AVP": 0.8634094962646854
+  }
+}

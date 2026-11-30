@@ -1,0 +1,414 @@
+ID	Strain Type	Class	Predictive value
+RaCa1T8KN20KD19KC23St1_23	Escherichia coli ATCC 25922	Active	0.872
+RaCa1T8KN20KD19Kt1_23	Escherichia coli ATCC 25922	Not Active	0.967
+RaCa1T8KN20KD19Kt1_29	Escherichia coli ATCC 25922	Not Active	0.96
+RaCa2P3RI4KS15KC18St1_18	Escherichia coli ATCC 25922	Active	0.997
+RaCa3T5KT8KS12C23SKt1_23	Escherichia coli ATCC 25922	Active	1
+RaCa3T5KT8KT9KS12KG27KG28Kt1_29	Escherichia coli ATCC 25922	Active	0.951
+RaCa3T8KT9KG27KG28Kt1_29	Escherichia coli ATCC 25922	Active	0.592
+RaCa5D8KM24RD18Kt1_28	Escherichia coli ATCC 25922	Not Active	0.978
+RaCa7P7KN10KY17Kt1_18	Escherichia coli ATCC 25922	Active	0.999
+RaCa7P7RT15K1Y17KN10Rt1_18	Escherichia coli ATCC 25922	Active	1
+RaCa7P7RT15KC18St1_18	Escherichia coli ATCC 25922	Active	0.997
+RaCa7P7RT15KY17KP14Kt1_18	Escherichia coli ATCC 25922	Active	1
+RaCa7P7RT15KY17KP3Rt1_18	Escherichia coli ATCC 25922	Active	1
+RaCa7P7RY17KT15Kt1_18	Escherichia coli ATCC 25922	Active	0.997
+RaCa7Y17KP14KT15Kt1_18	Escherichia coli ATCC 25922	Active	0.997
+RaCa7Y17KP7KT15Kt1_18	Escherichia coli ATCC 25922	Active	0.999
+RaCa7Y17KP14KC18St1_18	Escherichia coli ATCC 25922	Active	0.994
+AmMa1A12K	Escherichia coli ATCC 25922	Not Active	0.713
+AmMa1A21K	Escherichia coli ATCC 25922	Active	0.911
+AmMa1Q8K	Escherichia coli ATCC 25922	Not Active	0.615
+AmMa1T5K	Escherichia coli ATCC 25922	Not Active	0.745
+ApCe1G5R	Escherichia coli ATCC 25922	Active	0.832
+ApCe1P9R	Escherichia coli ATCC 25922	Not Active	0.54
+ApCe1V10R	Escherichia coli ATCC 25922	Active	0.858
+ApCe1Y3R	Escherichia coli ATCC 25922	Active	0.602
+ArTh1	Escherichia coli ATCC 25922	Active	1
+ArTh7	Escherichia coli ATCC 25922	Not Active	0.991
+CaCa2A12K	Escherichia coli ATCC 25922	Active	1
+CaCa2D21K	Escherichia coli ATCC 25922	Active	1
+CaCa2H9K	Escherichia coli ATCC 25922	Active	1
+CaCa2T4K	Escherichia coli ATCC 25922	Active	1
+CaCa2W22K	Escherichia coli ATCC 25922	Active	1
+CaCa4A6R	Escherichia coli ATCC 25922	Active	0.999
+CaCa4C10R	Escherichia coli ATCC 25922	Active	0.999
+CaCa4T7R	Escherichia coli ATCC 25922	Active	0.999
+CCH33	Escherichia coli ATCC 25922	Active	0.858
+CCH40	Escherichia coli ATCC 25922	Active	0.867
+CCH45	Escherichia coli ATCC 25922	Not Active	0.65
+CCH62	Escherichia coli ATCC 25922	Not Active	1
+CCH64	Escherichia coli ATCC 25922	Not Active	1
+CCH65	Escherichia coli ATCC 25922	Not Active	1
+CCH66	Escherichia coli ATCC 25922	Not Active	0.999
+CCH74	Escherichia coli ATCC 25922	Not Active	1
+CCH76	Escherichia coli ATCC 25922	Not Active	0.905
+CCH78	Escherichia coli ATCC 25922	Not Active	0.699
+CCH87	Escherichia coli ATCC 25922	Not Active	1
+CLIB_denovo12	Escherichia coli ATCC 25922	Active	0.983
+CLIB_denovo13	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo14	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo17	Escherichia coli ATCC 25922	Active	0.999
+CLIB_denovo18	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo19	Escherichia coli ATCC 25922	Not Active	0.561
+CLIB_denovo27	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo29	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo30	Escherichia coli ATCC 25922	Active	0.969
+CLIB_denovo5	Escherichia coli ATCC 25922	Active	1
+CLIB_denovo6	Escherichia coli ATCC 25922	Active	1
+CLIB1004	Escherichia coli ATCC 25922	Active	0.961
+CLIB1007	Escherichia coli ATCC 25922	Not Active	0.616
+CLIB1023	Escherichia coli ATCC 25922	Active	0.999
+DeNo1001	Escherichia coli ATCC 25922	Active	0.982
+DeNo1002	Escherichia coli ATCC 25922	Active	1
+DeNo1006	Escherichia coli ATCC 25922	Active	0.999
+DeNo1007	Escherichia coli ATCC 25922	Active	0.997
+DeNo1010	Escherichia coli ATCC 25922	Active	0.999
+DeNo1013	Escherichia coli ATCC 25922	Active	1
+DeNo1016	Escherichia coli ATCC 25922	Not Active	0.999
+DeNo1017	Escherichia coli ATCC 25922	Not Active	1
+DeNo1018	Escherichia coli ATCC 25922	Active	1
+DeNo1019	Escherichia coli ATCC 25922	Active	0.96
+DeNo1021	Escherichia coli ATCC 25922	Active	1
+DeNo1022	Escherichia coli ATCC 25922	Active	0.999
+DeNo1031	Escherichia coli ATCC 25922	Active	0.964
+DeNo1049	Escherichia coli ATCC 25922	Active	0.694
+DeNo1057	Escherichia coli ATCC 25922	Active	0.959
+Gly_TeBi1	Escherichia coli ATCC 25922	Active	0.982
+LiVe2A14K	Escherichia coli ATCC 25922	Active	0.976
+LiVe2I5K	Escherichia coli ATCC 25922	Not Active	0.674
+LiVe2S11K	Escherichia coli ATCC 25922	Active	0.994
+LoGi1	Escherichia coli ATCC 25922	Active	1
+LuAn1	Escherichia coli ATCC 25922	Not Active	0.98
+LySt1	Escherichia coli ATCC 25922	Active	0.975
+MaPo2	Escherichia coli ATCC 25922	Not Active	0.967
+MyGu1A3K	Escherichia coli ATCC 25922	Active	0.997
+MyGu1A6K	Escherichia coli ATCC 25922	Active	0.999
+MyGu1G13K	Escherichia coli ATCC 25922	Active	1
+MyGu1L14K	Escherichia coli ATCC 25922	Active	0.959
+MyGu1Y11K	Escherichia coli ATCC 25922	Active	0.997
+NaVi3T5R	Escherichia coli ATCC 25922	Active	0.912
+NaVi3W7K	Escherichia coli ATCC 25922	Not Active	0.965
+OdMa12N20K	Escherichia coli ATCC 25922	Not Active	0.73
+OdMa12T5K	Escherichia coli ATCC 25922	Not Active	0.905
+OdMa2A9R	Escherichia coli ATCC 25922	Not Active	0.948
+OdMa2C15K	Escherichia coli ATCC 25922	Active	0.995
+OdMa2G16K	Escherichia coli ATCC 25922	Not Active	0.91
+OdMa2G19K	Escherichia coli ATCC 25922	Not Active	0.912
+OdMa2G5R	Escherichia coli ATCC 25922	Not Active	0.852
+OdMa2L3R	Escherichia coli ATCC 25922	Not Active	0.813
+OdMa2S18K	Escherichia coli ATCC 25922	Not Active	0.779
+PaVa1H13K	Escherichia coli ATCC 25922	Active	0.977
+PaVa1H13R	Escherichia coli ATCC 25922	Active	0.976
+PaVa1P2R	Escherichia coli ATCC 25922	Active	0.956
+PaVa1Q5K	Escherichia coli ATCC 25922	Active	0.988
+PaVa1Q6R	Escherichia coli ATCC 25922	Active	0.984
+PaVa1V7R	Escherichia coli ATCC 25922	Not Active	0.615
+PeNi4G10R	Escherichia coli ATCC 25922	Active	0.979
+PeNi4G4K	Escherichia coli ATCC 25922	Active	0.832
+PeNi4L7R	Escherichia coli ATCC 25922	Active	0.816
+PeNi4V13K	Escherichia coli ATCC 25922	Not Active	0.664
+PeNi4V9R	Escherichia coli ATCC 25922	Active	0.631
+PoAn1	Escherichia coli ATCC 25922	Active	0.999
+RaCa12N8KE18Kt6_18	Escherichia coli ATCC 25922	Not Active	0.993
+RaCa1D12KD19Kt1_23	Escherichia coli ATCC 25922	Active	0.533
+RaCa1D12Kt1_23	Escherichia coli ATCC 25922	Not Active	0.995
+RaCa2A19K	Escherichia coli ATCC 25922	Not Active	0.995
+RaCa2A19KI4K	Escherichia coli ATCC 25922	Active	0.88
+RaCa2A19KI4KP3R	Escherichia coli ATCC 25922	Active	0.999
+RaCa2C18SC24S	Escherichia coli ATCC 25922	Active	0.74
+RaCa2C24S	Escherichia coli ATCC 25922	Not Active	0.992
+RaCa2I4K	Escherichia coli ATCC 25922	Not Active	0.995
+RaCa2I4KS15Kt1_18	Escherichia coli ATCC 25922	Active	0.652
+RaCa2I4KT21KA19K	Escherichia coli ATCC 25922	Active	0.908
+RaCa2P14K	Escherichia coli ATCC 25922	Not Active	0.975
+RaCa2P3RI4KS15Kt1_18	Escherichia coli ATCC 25922	Active	0.988
+RaCa2P3RS15Kt1_18	Escherichia coli ATCC 25922	Active	0.805
+RaCa2S15K	Escherichia coli ATCC 25922	Not Active	0.979
+RaCa2S15KA19KT21K	Escherichia coli ATCC 25922	Not Active	0.549
+RaCa2t1_18	Escherichia coli ATCC 25922	Not Active	1
+RaCa3C29St1_29	Escherichia coli ATCC 25922	Not Active	0.596
+RaCa3S12KC23St1_23	Escherichia coli ATCC 25922	Active	0.503
+RaCa3S12Kt1_23	Escherichia coli ATCC 25922	Active	0.915
+RaCa3S12Kt1_29	Escherichia coli ATCC 25922	Active	0.504
+RaCa3t1_29	Escherichia coli ATCC 25922	Not Active	0.755
+RaCa3T5KT8KC23St1_23	Escherichia coli ATCC 25922	Active	0.993
+RaCa3T5KT8KS12Kt1_23	Escherichia coli ATCC 25922	Active	0.987
+RaCa3T5KT8KS12Kt1_29	Escherichia coli ATCC 25922	Active	0.593
+RaCa3T5KT8Kt1_23	Escherichia coli ATCC 25922	Active	0.984
+RaCa5D8KI5KD18Rt1_28	Escherichia coli ATCC 25922	Not Active	0.994
+RaCa7P7K	Escherichia coli ATCC 25922	Not Active	0.949
+RaCa7P7KG25R	Escherichia coli ATCC 25922	Active	0.846
+RaCa7P7KG25RR4K	Escherichia coli ATCC 25922	Not Active	0.585
+RaCa7P7KN10K	Escherichia coli ATCC 25922	Active	0.704
+RaCa7P7KN10Kt1_18	Escherichia coli ATCC 25922	Not Active	0.843
+RaCa7P7KN10KY17K	Escherichia coli ATCC 25922	Active	0.999
+RaCa7P7RT15K	Escherichia coli ATCC 25922	Active	0.981
+RaCa7P7RT15Kt1_18	Escherichia coli ATCC 25922	Active	0.705
+RaCa7P7RY17K	Escherichia coli ATCC 25922	Active	0.993
+RaCa7P7RY17Kt1_18	Escherichia coli ATCC 25922	Active	0.987
+RaCa7P7RY17KT15K	Escherichia coli ATCC 25922	Active	0.984
+RaCa7Y17KP14Kt1_18	Escherichia coli ATCC 25922	Active	0.908
+RaCa7Y17KP14KT15K	Escherichia coli ATCC 25922	Active	0.997
+RaCa7Y17KP7K	Escherichia coli ATCC 25922	Active	0.997
+RaCa7Y17KP7KT15K	Escherichia coli ATCC 25922	Active	0.996
+Ranatuerin2Ct6_25	Escherichia coli ATCC 25922	Not Active	0.991
+TaCu1	Escherichia coli ATCC 25922	Not Active	0.946
+TeBi1A19K	Escherichia coli ATCC 25922	Active	0.993
+TeBi1D11K	Escherichia coli ATCC 25922	Active	0.999
+TeBi1G21K	Escherichia coli ATCC 25922	Active	0.992
+TeBi1I4K	Escherichia coli ATCC 25922	Active	0.958
+TeBi1P5K	Escherichia coli ATCC 25922	Active	0.999
+TeBi1V14K	Escherichia coli ATCC 25922	Active	0.977
+TeBi1W6K	Escherichia coli ATCC 25922	Not Active	0.684
+TeRu4F28K	Escherichia coli ATCC 25922	Active	0.513
+TeRu4N15K	Escherichia coli ATCC 25922	Active	0.72
+TeRu4N29K	Escherichia coli ATCC 25922	Active	0.704
+TeRu4S1R	Escherichia coli ATCC 25922	Active	0.743
+TeRu4S6K	Escherichia coli ATCC 25922	Active	0.825
+WiCa1	Escherichia coli ATCC 25922	Active	0.962
+NaVi3L4K	Escherichia coli ATCC 25922	Active	0.876
+CCH5	Escherichia coli ATCC 25922	Not Active	0.981
+CLIB1017	Escherichia coli ATCC 25922	Active	0.977
+DeNo1027	Escherichia coli ATCC 25922	Active	0.997
+DeNo1034	Escherichia coli ATCC 25922	Active	1
+DeNo1046	Escherichia coli ATCC 25922	Active	0.995
+DeNo1051	Escherichia coli ATCC 25922	Active	0.727
+PlVi2	Escherichia coli ATCC 25922	Not Active	0.996
+RaCa1C29St1_29	Escherichia coli ATCC 25922	Not Active	1
+RaCa1t1_29	Escherichia coli ATCC 25922	Not Active	1
+RaCa2A19Kt5_24	Escherichia coli ATCC 25922	Not Active	0.973
+RaCa3S12Kt10_27	Escherichia coli ATCC 25922	Not Active	0.966
+BoMo4	Escherichia coli ATCC 25922	Active	0.927
+DeNo1026	Escherichia coli ATCC 25922	Active	1
+RaCa10E21KE23R	Escherichia coli ATCC 25922	Active	0.997
+RaCa7Y17KP14K	Escherichia coli ATCC 25922	Active	0.997
+AgIp1	Escherichia coli ATCC 25922	Not Active	0.984
+AgIp2	Escherichia coli ATCC 25922	Not Active	0.999
+AgSt1	Escherichia coli ATCC 25922	Not Active	0.999
+AmTr1	Escherichia coli ATCC 25922	Not Active	0.999
+AnGa1	Escherichia coli ATCC 25922	Active	0.808
+AnGa2	Escherichia coli ATCC 25922	Active	0.999
+ApCa1	Escherichia coli ATCC 25922	Active	0.678
+ApCa2	Escherichia coli ATCC 25922	Not Active	0.945
+ApCa3	Escherichia coli ATCC 25922	Active	0.917
+ApCa4	Escherichia coli ATCC 25922	Active	0.905
+ArTh2	Escherichia coli ATCC 25922	Not Active	0.853
+ArTh3	Escherichia coli ATCC 25922	Not Active	0.986
+ArTh5	Escherichia coli ATCC 25922	Not Active	0.997
+ArTh8	Escherichia coli ATCC 25922	Not Active	0.935
+ArTh9	Escherichia coli ATCC 25922	Not Active	1
+AsAm1	Escherichia coli ATCC 25922	Active	0.866
+AsGo1	Escherichia coli ATCC 25922	Active	0.602
+AsGo2	Escherichia coli ATCC 25922	Not Active	1
+AtBe1	Escherichia coli ATCC 25922	Not Active	0.999
+BoMo1	Escherichia coli ATCC 25922	Not Active	0.965
+BoMo2	Escherichia coli ATCC 25922	Not Active	0.962
+BoMo3	Escherichia coli ATCC 25922	Not Active	1
+BoMo6	Escherichia coli ATCC 25922	Not Active	0.988
+CabCar1	Escherichia coli ATCC 25922	Not Active	0.999
+CCH1	Escherichia coli ATCC 25922	Not Active	0.966
+CCH10	Escherichia coli ATCC 25922	Not Active	0.907
+CCH100	Escherichia coli ATCC 25922	Not Active	0.991
+CCH101	Escherichia coli ATCC 25922	Not Active	0.97
+CCH102	Escherichia coli ATCC 25922	Not Active	0.654
+CCH103	Escherichia coli ATCC 25922	Not Active	1
+CCH104	Escherichia coli ATCC 25922	Not Active	0.993
+CCH105	Escherichia coli ATCC 25922	Not Active	0.999
+CCH106	Escherichia coli ATCC 25922	Not Active	1
+CCH107	Escherichia coli ATCC 25922	Not Active	0.992
+CCH108	Escherichia coli ATCC 25922	Not Active	0.993
+CCH109	Escherichia coli ATCC 25922	Not Active	1
+CCH11	Escherichia coli ATCC 25922	Active	0.728
+CCH110	Escherichia coli ATCC 25922	Not Active	1
+CCH111	Escherichia coli ATCC 25922	Active	0.994
+CCH13	Escherichia coli ATCC 25922	Not Active	0.983
+CCH14	Escherichia coli ATCC 25922	Not Active	0.919
+CCH15	Escherichia coli ATCC 25922	Not Active	0.961
+CCH16	Escherichia coli ATCC 25922	Not Active	0.948
+CCH17	Escherichia coli ATCC 25922	Not Active	0.795
+CCH19	Escherichia coli ATCC 25922	Not Active	0.62
+CCH2	Escherichia coli ATCC 25922	Not Active	0.992
+CCH22	Escherichia coli ATCC 25922	Not Active	1
+CCH23	Escherichia coli ATCC 25922	Not Active	1
+CCH24	Escherichia coli ATCC 25922	Active	0.695
+CCH25	Escherichia coli ATCC 25922	Active	0.63
+CCH26	Escherichia coli ATCC 25922	Not Active	0.849
+CCH27	Escherichia coli ATCC 25922	Not Active	1
+CCH28	Escherichia coli ATCC 25922	Active	0.984
+CCH29	Escherichia coli ATCC 25922	Not Active	0.951
+CCH3	Escherichia coli ATCC 25922	Not Active	0.993
+CCH30	Escherichia coli ATCC 25922	Not Active	0.59
+CCH31	Escherichia coli ATCC 25922	Active	0.987
+CCH32	Escherichia coli ATCC 25922	Not Active	0.754
+CCH36	Escherichia coli ATCC 25922	Active	0.907
+CCH37	Escherichia coli ATCC 25922	Not Active	0.875
+CCH39	Escherichia coli ATCC 25922	Not Active	0.987
+CCH4	Escherichia coli ATCC 25922	Not Active	0.999
+CCH41	Escherichia coli ATCC 25922	Active	0.942
+CCH42	Escherichia coli ATCC 25922	Active	0.739
+CCH43	Escherichia coli ATCC 25922	Active	0.994
+CCH44	Escherichia coli ATCC 25922	Not Active	0.979
+CCH46	Escherichia coli ATCC 25922	Not Active	0.853
+CCH47	Escherichia coli ATCC 25922	Not Active	0.996
+CCH48	Escherichia coli ATCC 25922	Not Active	1
+CCH49	Escherichia coli ATCC 25922	Not Active	0.999
+CCH50	Escherichia coli ATCC 25922	Active	0.685
+CCH52	Escherichia coli ATCC 25922	Not Active	0.98
+CCH55	Escherichia coli ATCC 25922	Not Active	1
+CCH56	Escherichia coli ATCC 25922	Not Active	1
+CCH57	Escherichia coli ATCC 25922	Not Active	1
+CCH58	Escherichia coli ATCC 25922	Not Active	0.989
+CCH59	Escherichia coli ATCC 25922	Not Active	1
+CCH6	Escherichia coli ATCC 25922	Not Active	0.871
+CCH60	Escherichia coli ATCC 25922	Not Active	0.979
+CCH61	Escherichia coli ATCC 25922	Not Active	1
+CCH67	Escherichia coli ATCC 25922	Not Active	1
+CCH69	Escherichia coli ATCC 25922	Not Active	1
+CCH7	Escherichia coli ATCC 25922	Not Active	0.991
+CCH71	Escherichia coli ATCC 25922	Active	0.554
+CCH72	Escherichia coli ATCC 25922	Not Active	0.993
+CCH73	Escherichia coli ATCC 25922	Not Active	0.926
+CCH75	Escherichia coli ATCC 25922	Not Active	1
+CCH77	Escherichia coli ATCC 25922	Not Active	0.938
+CCH79	Escherichia coli ATCC 25922	Not Active	1
+CCH80	Escherichia coli ATCC 25922	Not Active	0.999
+CCH82	Escherichia coli ATCC 25922	Not Active	0.999
+CCH83	Escherichia coli ATCC 25922	Not Active	0.863
+CCH85	Escherichia coli ATCC 25922	Not Active	0.983
+CCH86	Escherichia coli ATCC 25922	Not Active	0.933
+CCH88	Escherichia coli ATCC 25922	Not Active	0.998
+CCH89	Escherichia coli ATCC 25922	Not Active	1
+CCH90	Escherichia coli ATCC 25922	Not Active	0.671
+CCH91	Escherichia coli ATCC 25922	Not Active	1
+CCH92	Escherichia coli ATCC 25922	Not Active	0.999
+CCH93	Escherichia coli ATCC 25922	Not Active	0.704
+CCH94	Escherichia coli ATCC 25922	Not Active	0.652
+CCH96	Escherichia coli ATCC 25922	Not Active	0.674
+CCH97	Escherichia coli ATCC 25922	Active	0.913
+CCH98	Escherichia coli ATCC 25922	Not Active	0.983
+CCH99	Escherichia coli ATCC 25922	Not Active	0.965
+CLIB_deno36	Escherichia coli ATCC 25922	Active	0.893
+CLIB_deno38	Escherichia coli ATCC 25922	Not Active	0.846
+CLIB_denovo1	Escherichia coli ATCC 25922	Active	0.892
+CLIB_denovo2	Escherichia coli ATCC 25922	Not Active	0.925
+CLIB_denovo3	Escherichia coli ATCC 25922	Active	0.999
+CLIB_denovo8	Escherichia coli ATCC 25922	Not Active	0.786
+CLIB1005	Escherichia coli ATCC 25922	Active	0.966
+CLIB1006	Escherichia coli ATCC 25922	Active	0.856
+CLIB1011	Escherichia coli ATCC 25922	Not Active	0.995
+CLIB1012	Escherichia coli ATCC 25922	Not Active	0.956
+CLIB1014	Escherichia coli ATCC 25922	Not Active	0.67
+CLIB1015	Escherichia coli ATCC 25922	Not Active	1
+CLIB1018	Escherichia coli ATCC 25922	Not Active	0.968
+CLIB1020	Escherichia coli ATCC 25922	Not Active	0.985
+CLIB1021	Escherichia coli ATCC 25922	Active	0.911
+CLIB1028	Escherichia coli ATCC 25922	Not Active	0.994
+CLIB1029	Escherichia coli ATCC 25922	Not Active	0.516
+CLIB1031	Escherichia coli ATCC 25922	Not Active	0.863
+CLIB1032	Escherichia coli ATCC 25922	Not Active	0.998
+CLIB1035	Escherichia coli ATCC 25922	Not Active	0.982
+CLIB1036	Escherichia coli ATCC 25922	Not Active	0.953
+CLIB1037	Escherichia coli ATCC 25922	Not Active	1
+CoFl1	Escherichia coli ATCC 25922	Not Active	0.988
+CoQu2	Escherichia coli ATCC 25922	Active	0.839
+CoQu3	Escherichia coli ATCC 25922	Not Active	0.746
+CuSa1	Escherichia coli ATCC 25922	Not Active	0.998
+DeNo1005	Escherichia coli ATCC 25922	Active	1
+DeNo1008	Escherichia coli ATCC 25922	Active	1
+DeNo1015	Escherichia coli ATCC 25922	Active	0.742
+DeNo1023	Escherichia coli ATCC 25922	Active	1
+DeNo1024	Escherichia coli ATCC 25922	Active	1
+DeNo1025	Escherichia coli ATCC 25922	Not Active	0.994
+DeNo1028	Escherichia coli ATCC 25922	Not Active	0.998
+DeNo1029	Escherichia coli ATCC 25922	Not Active	0.686
+DeNo1030	Escherichia coli ATCC 25922	Active	0.944
+DeNo1032	Escherichia coli ATCC 25922	Not Active	1
+DeNo1033	Escherichia coli ATCC 25922	Not Active	1
+DeNo1035	Escherichia coli ATCC 25922	Active	0.998
+DeNo1036	Escherichia coli ATCC 25922	Not Active	0.998
+DeNo1040	Escherichia coli ATCC 25922	Not Active	0.995
+DeNo1041	Escherichia coli ATCC 25922	Active	0.9
+DeNo1042	Escherichia coli ATCC 25922	Not Active	0.977
+DeNo1044	Escherichia coli ATCC 25922	Not Active	1
+DeNo1047	Escherichia coli ATCC 25922	Active	0.872
+DeNo1048	Escherichia coli ATCC 25922	Active	0.98
+DeNo1050	Escherichia coli ATCC 25922	Active	0.88
+DeNo1052	Escherichia coli ATCC 25922	Not Active	0.985
+DeNo1053	Escherichia coli ATCC 25922	Active	0.64
+DeNo1054	Escherichia coli ATCC 25922	Active	0.772
+DeNo1055	Escherichia coli ATCC 25922	Active	0.973
+DeNo1058	Escherichia coli ATCC 25922	Active	0.907
+DoSe1	Escherichia coli ATCC 25922	Not Active	0.898
+DrEr1	Escherichia coli ATCC 25922	Active	1
+DrMe4	Escherichia coli ATCC 25922	Not Active	0.998
+DrMe8	Escherichia coli ATCC 25922	Not Active	0.965
+DrSe1	Escherichia coli ATCC 25922	Active	0.896
+GaGa1	Escherichia coli ATCC 25922	Active	0.563
+GoBa1	Escherichia coli ATCC 25922	Not Active	1
+KlLa1	Escherichia coli ATCC 25922	Not Active	0.999
+OnMy1	Escherichia coli ATCC 25922	Not Active	0.722
+OrSa3	Escherichia coli ATCC 25922	Not Active	1
+OrSa5	Escherichia coli ATCC 25922	Not Active	0.928
+OxRu1	Escherichia coli ATCC 25922	Not Active	0.973
+Palustrint10_25	Escherichia coli ATCC 25922	Not Active	0.972
+Palustrint10_28	Escherichia coli ATCC 25922	Not Active	0.961
+Palustrint10_29	Escherichia coli ATCC 25922	Not Active	0.999
+Palustrint13_29	Escherichia coli ATCC 25922	Not Active	0.999
+Palustrint15_25	Escherichia coli ATCC 25922	Not Active	1
+RaCa10E21KE23Rt1_20	Escherichia coli ATCC 25922	Not Active	0.887
+RaCa10E21KE23Rt3_16	Escherichia coli ATCC 25922	Not Active	0.884
+RaCa10E21KE23Rt3_19	Escherichia coli ATCC 25922	Not Active	0.596
+RaCa10E21KE23Rt3_22	Escherichia coli ATCC 25922	Active	0.989
+RaCa12N8KE18Kt6_15	Escherichia coli ATCC 25922	Active	0.685
+RaCa1C23St1_23	Escherichia coli ATCC 25922	Not Active	1
+RaCa1P31Kt14_31	Escherichia coli ATCC 25922	Not Active	0.98
+RaCa2A19Kt10_24	Escherichia coli ATCC 25922	Not Active	0.998
+RaCa2A19Kt12_23	Escherichia coli ATCC 25922	Not Active	1
+RaCa2A19Kt12_24	Escherichia coli ATCC 25922	Not Active	1
+RaCa2A19Kt15_23	Escherichia coli ATCC 25922	Not Active	1
+RaCa2A19Kt15_24	Escherichia coli ATCC 25922	Not Active	1
+RaCa2A19Kt9_22	Escherichia coli ATCC 25922	Not Active	0.999
+RaCa3S12Kt10_23	Escherichia coli ATCC 25922	Not Active	0.971
+RaCa3S12Kt10_24	Escherichia coli ATCC 25922	Not Active	0.994
+RaCa3S12Kt20_29	Escherichia coli ATCC 25922	Not Active	0.994
+RaCa3S12Kt4_23	Escherichia coli ATCC 25922	Not Active	0.996
+RaCa5D8KQ23Ct5_22	Escherichia coli ATCC 25922	Not Active	0.998
+RaCa7L8KG25RR4Kt1_18	Escherichia coli ATCC 25922	Not Active	0.999
+RaCa7L8KG25Rt1_18	Escherichia coli ATCC 25922	Not Active	0.998
+RaCa7P7KG25RR4Kt1_18	Escherichia coli ATCC 25922	Not Active	0.998
+RaCa7P7KG25Rt1_18	Escherichia coli ATCC 25922	Not Active	0.998
+RaCa7P7RT15Kt5_15	Escherichia coli ATCC 25922	Not Active	0.964
+RaCa7P7RT15Kt5_18	Escherichia coli ATCC 25922	Not Active	0.999
+RaCa7P7RT15Kt7_18	Escherichia coli ATCC 25922	Not Active	0.999
+RaCa7P7RT15Kt9_22	Escherichia coli ATCC 25922	Not Active	1
+RaCa7t1_18	Escherichia coli ATCC 25922	Not Active	0.998
+Ranatuerin2Ct17_26	Escherichia coli ATCC 25922	Not Active	0.995
+Ranatuerin2Ct17_27	Escherichia coli ATCC 25922	Not Active	0.998
+Ranatuerin2Ct9_26	Escherichia coli ATCC 25922	Not Active	0.981
+Ranatuerin2Rt14_30	Escherichia coli ATCC 25922	Not Active	0.892
+Ranatuerin2Rt16_30	Escherichia coli ATCC 25922	Not Active	0.982
+Ranatuerin2Rt21_30	Escherichia coli ATCC 25922	Not Active	0.996
+Ranatuerin4t11_24	Escherichia coli ATCC 25922	Not Active	0.998
+Ranatuerin4t8_24	Escherichia coli ATCC 25922	Not Active	1
+SaCe1	Escherichia coli ATCC 25922	Active	0.964
+SaCe2	Escherichia coli ATCC 25922	Not Active	0.983
+ScCh1	Escherichia coli ATCC 25922	Not Active	1
+ScMu1	Escherichia coli ATCC 25922	Not Active	1
+SpOl1	Escherichia coli ATCC 25922	Not Active	0.999
+TeBi1V9K	Escherichia coli ATCC 25922	Active	0.695
+TrSc1	Escherichia coli ATCC 25922	Not Active	1
+TrVe1	Escherichia coli ATCC 25922	Not Active	1
+VeVe1	Escherichia coli ATCC 25922	Not Active	1
+ViVi1	Escherichia coli ATCC 25922	Not Active	0.999
+XeLa1	Escherichia coli ATCC 25922	Not Active	0.993
+XeLa4	Escherichia coli ATCC 25922	Not Active	0.994
+XeLa5	Escherichia coli ATCC 25922	Not Active	1
+ZiVi1	Escherichia coli ATCC 25922	Not Active	1
+CCH8	Escherichia coli ATCC 25922	Not Active	0.99
+CoQu1	Escherichia coli ATCC 25922	Not Active	0.898
+RaCa2C18St1_18	Escherichia coli ATCC 25922	Not Active	0.999
+MaPo1	Escherichia coli ATCC 25922	Active	0.999
+CCH9	Escherichia coli ATCC 25922	Not Active	0.994
+CLIB_denovo39	Escherichia coli ATCC 25922	Active	0.783
+RaCa12N8KE18Kt6_20	Escherichia coli ATCC 25922	Not Active	0.598

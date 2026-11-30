@@ -1,0 +1,5 @@
+Model,TestPairs,OldMacroF1Percent,NewMacroF1Percent,ChangedClassifications,MaxAbsoluteProbabilityDifference,MeanAbsoluteProbabilityDifference,ProbabilitiesExactlyEqual,ProbabilitiesWithin1e_6,DetailFile,PairComparisonFile
+MLP,6171,74.00553337951669,74.00553337951669,0,0.0,0.0,True,True,MLP/summary.json,MLP/pair_comparison.csv
+XGBoost,6171,74.45467240511478,74.45467240511478,0,0.0,0.0,True,True,XGBoost/summary.json,XGBoost/pair_comparison.csv
+SVM,6171,68.81762958792922,68.81762958792922,0,0.0,0.0,True,True,SVM/summary.json,SVM/pair_comparison.csv
+HLP,6171,75.5077624558034,75.5077624558034,0,1.1920928955078125e-07,1.0616262386768955e-08,False,True,HLP/summary.json,HLP/pair_comparison.csv

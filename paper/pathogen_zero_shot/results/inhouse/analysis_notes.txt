@@ -1,0 +1,27 @@
+Dataset: In-house (Peptaid)
+Prediction prefix: inductive_peptaid
+One-off reuse of the zero-shot plotting script; this is not a pathogen-held-out evaluation.
+
+Model: xgboost+mlp+han
+Positive prediction: score > 0.5
+labels: /projects/amp/triAMPh/triAMPh/data/predictions/inductive_peptaid_labels.npy
+scores: /projects/amp/triAMPh/triAMPh/data/predictions/inductive_peptaid_xgboost+mlp+han.npy
+pathogens: /projects/amp/triAMPh/triAMPh/data/predictions/inductive_peptaid_pathogens.npy
+
+Evaluation: 3076 pairs, 7 species, 1354 positive, 1722 negative.
+Counts are peptide-pathogen pairs, not unique peptides. dataset_fraction uses all evaluation pairs as its denominator.
+Species are sorted by pair count descending, with alphabetical tie-breaking.
+Figure and CSV metrics are percentages (native value times 100), including MCC in [-100, 100].
+Input scores, the threshold and CSV *_fraction columns retain [0, 1] units. No rounding precedes averaging.
+Panels: A contribution, B threshold metrics, C discrimination, D pooled versus species mean.
+Heatmap colour limits span the observed threshold metrics; a constant matrix uses a narrow display range.
+F1 is positive-class F1. AP is sklearn average precision, not trapezoidal PR AUC.
+AUROC requires both observed classes; AP requires at least one positive.
+Undefined precision, recall, F1 and MCC (zero denominator) are NA.
+Species macro means average defined per-species metrics equally; n_species_defined records each denominator.
+Pooled metrics are recomputed on all pairs, not averages of per-species values.
+The positive percentage is an AP reference; AUROC's chance reference is 50%.
+These are descriptive point estimates; no confidence intervals or significance tests are implied.
+The fixed threshold is not optimized on held-out data.
+Arrays are assumed aligned: equal lengths cannot verify row identity without example IDs.
+The input arrays alone cannot establish species exclusion from model development.

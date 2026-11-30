@@ -1,0 +1,24 @@
+Meta paths:[['is_active', 'is_similar_g'], ['is_susceptable', 'is_similar_p'], ['is_similar_p', 'is_active'], ['is_similar_g', 'is_susceptable'], ['is_active', 'is_susceptable'], ['is_susceptable', 'is_active']]
+HAN input size:256
+HAN Hidden size:64
+Number of attention heads for GAT:4
+HAN Dropout:0.5
+Semantic Attention Vector Size:128
+Peptide Distance Percentile Cutoff:15
+Genome Distance Percentile Cutoff:30
+
+Learning Rate:0.0001
+Scheduler Step Size:
+Scheduler Gamma:
+Early Stopper Epsilon:0.0001
+Early Stopper Patience:2000
+Number of Epochs:2000
+
+Path:/projects/amp/triAMPh/thesis_extended/outputs/inductive/2025-11-28_18-47-50
+Prefix:
+Message Passing Proportion in Training:0.5
+Learning Scheme:inductive
+
+Add Self Embeddings:False
+Add Self Loops:True
+

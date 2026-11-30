@@ -1,0 +1,241 @@
+Dataset,Metric,Model,Value,p_raw,p_corrected,is_significant
+Test,Accuracy,xgboost,76.42,1e-05,0.0022400000000000002,True
+Test,Accuracy,svm,70.99,1e-05,0.0022400000000000002,True
+Test,Accuracy,mlp,74.33,1e-05,0.0022400000000000002,True
+Test,Accuracy,han,73.57000000000001,1e-05,0.0022400000000000002,True
+Test,Accuracy,xgboost+svm,76.02,1e-05,0.0022400000000000002,True
+Test,Accuracy,xgboost+mlp,77.51,0.0089,0.5073,False
+Test,Accuracy,xgboost+han,77.05,0.00374,0.26927999999999996,False
+Test,Accuracy,svm+mlp,75.81,1e-05,0.0022400000000000002,True
+Test,Accuracy,svm+han,72.65,1e-05,0.0022400000000000002,True
+Test,Accuracy,mlp+han,76.36,5e-05,0.005350000000000001,True
+Test,Accuracy,xgboost+svm+mlp,77.31,0.00014,0.013859999999999999,False
+Test,Accuracy,xgboost+svm+han,76.7,0.00013,0.01326,False
+Test,Accuracy,xgboost+mlp+han,77.91,,,False
+Test,Accuracy,svm+mlp+han,76.97,0.00644,0.4216,False
+Test,Accuracy,xgboost+svm+mlp+han,77.77,0.18608,1.0,False
+Test,Precision,xgboost,76.13,1e-05,0.0022400000000000002,True
+Test,Precision,svm,72.15,1e-05,0.0022400000000000002,True
+Test,Precision,mlp,71.99,1e-05,0.0022400000000000002,True
+Test,Precision,han,69.05,1e-05,0.0022400000000000002,True
+Test,Precision,xgboost+svm,76.8,1e-05,0.0022400000000000002,True
+Test,Precision,xgboost+mlp,78.34,0.12992,1.0,False
+Test,Precision,xgboost+han,77.73,0.00992,0.5456,False
+Test,Precision,svm+mlp,76.4,1e-05,0.0022400000000000002,True
+Test,Precision,svm+han,75.68,2e-05,0.0022800000000000003,True
+Test,Precision,mlp+han,76.81,0.00014,0.013859999999999999,False
+Test,Precision,xgboost+svm+mlp,78.29,0.04593,1.0,False
+Test,Precision,xgboost+svm+han,77.42,0.00124,0.09796,False
+Test,Precision,xgboost+mlp+han,78.60000000000001,0.47181,1.0,False
+Test,Precision,svm+mlp+han,77.71000000000001,0.02412,1.0,False
+Test,Precision,xgboost+svm+mlp+han,78.62,,,False
+Test,Recall,xgboost,75.25,1e-05,0.0022400000000000002,True
+Test,Recall,svm,66.01,1e-05,0.0022400000000000002,True
+Test,Recall,mlp,77.53999999999999,1e-05,0.0022400000000000002,True
+Test,Recall,han,83.02000000000001,,,False
+Test,Recall,xgboost+svm,72.82,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+mlp,74.49,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+han,74.22,1e-05,0.0022400000000000002,True
+Test,Recall,svm+mlp,72.92,1e-05,0.0022400000000000002,True
+Test,Recall,svm+han,64.72,1e-05,0.0022400000000000002,True
+Test,Recall,mlp+han,73.82,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+svm+mlp,74.02,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+svm+han,73.72,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+mlp+han,75.18,1e-05,0.0022400000000000002,True
+Test,Recall,svm+mlp+han,74.02,1e-05,0.0022400000000000002,True
+Test,Recall,xgboost+svm+mlp+han,74.75,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,xgboost,75.69,0.00041,0.03526,False
+Test,Micro F1-Score,svm,68.95,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,mlp,74.66000000000001,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,han,75.4,0.01174,0.6339600000000001,False
+Test,Micro F1-Score,xgboost+svm,74.76,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,xgboost+mlp,76.36,0.00299,0.22425,False
+Test,Micro F1-Score,xgboost+han,75.92999999999999,0.00359,0.26566,False
+Test,Micro F1-Score,svm+mlp,74.62,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,svm+han,69.77,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,mlp+han,75.28,0.00018,0.01692,False
+Test,Micro F1-Score,xgboost+svm+mlp,76.09,1e-05,0.0022400000000000002,True
+Test,Micro F1-Score,xgboost+svm+han,75.53,7e-05,0.007279999999999999,True
+Test,Micro F1-Score,xgboost+mlp+han,76.86,,,False
+Test,Micro F1-Score,svm+mlp+han,75.82,0.00539,0.37729999999999997,False
+Test,Micro F1-Score,xgboost+svm+mlp+han,76.63,0.1039,1.0,False
+Test,Macro F1-Score,xgboost,74.45,0.00802,0.48119999999999996,False
+Test,Macro F1-Score,svm,68.82000000000001,1e-05,0.0022400000000000002,True
+Test,Macro F1-Score,mlp,74.00999999999999,0.00239,0.18164000000000002,False
+Test,Macro F1-Score,han,75.51,0.33318,1.0,False
+Test,Macro F1-Score,xgboost+svm,73.83,0.00078,0.06318,False
+Test,Macro F1-Score,xgboost+mlp,75.29,0.01697,0.8484999999999999,False
+Test,Macro F1-Score,xgboost+han,74.5,0.00627,0.4216,False
+Test,Macro F1-Score,svm+mlp,73.11999999999999,2e-05,0.0022800000000000003,True
+Test,Macro F1-Score,svm+han,69.22,1e-05,0.0022400000000000002,True
+Test,Macro F1-Score,mlp+han,74.3,0.00773,0.47926,False
+Test,Macro F1-Score,xgboost+svm+mlp,75.01,0.00039,0.03393,False
+Test,Macro F1-Score,xgboost+svm+han,74.21,0.00174,0.13572,False
+Test,Macro F1-Score,xgboost+mlp+han,75.98,,,False
+Test,Macro F1-Score,svm+mlp+han,74.6,0.02032,0.99568,False
+Test,Macro F1-Score,xgboost+svm+mlp+han,75.71,0.25056,1.0,False
+Test,MCC,xgboost,52.81,1e-05,0.0022400000000000002,True
+Test,MCC,svm,41.980000000000004,1e-05,0.0022400000000000002,True
+Test,MCC,mlp,48.86,1e-05,0.0022400000000000002,True
+Test,MCC,han,48.3,1e-05,0.0022400000000000002,True
+Test,MCC,xgboost+svm,52.01,1e-05,0.0022400000000000002,True
+Test,MCC,xgboost+mlp,55.00000000000001,0.00868,0.50344,False
+Test,MCC,xgboost+han,54.08,0.00363,0.26566,False
+Test,MCC,svm+mlp,51.580000000000005,1e-05,0.0022400000000000002,True
+Test,MCC,svm+han,45.53,1e-05,0.0022400000000000002,True
+Test,MCC,mlp+han,52.68000000000001,5e-05,0.005350000000000001,True
+Test,MCC,xgboost+svm+mlp,54.620000000000005,0.00014,0.013859999999999999,False
+Test,MCC,xgboost+svm+han,53.37,0.00013,0.01326,False
+Test,MCC,xgboost+mlp+han,55.800000000000004,,,False
+Test,MCC,svm+mlp+han,53.92,0.0062,0.4216,False
+Test,MCC,xgboost+svm+mlp+han,55.52,0.183,1.0,False
+Test,AUROC,xgboost,84.85000000000001,1e-05,0.0022400000000000002,True
+Test,AUROC,svm,77.91,1e-05,0.0022400000000000002,True
+Test,AUROC,mlp,82.13000000000001,1e-05,0.0022400000000000002,True
+Test,AUROC,han,82.45,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+svm,84.32,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+mlp,85.38,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+han,86.21,0.07428,1.0,False
+Test,AUROC,svm+mlp,83.59,1e-05,0.0022400000000000002,True
+Test,AUROC,svm+han,81.74,1e-05,0.0022400000000000002,True
+Test,AUROC,mlp+han,85.03,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+svm+mlp,85.3,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+svm+han,85.52,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+mlp+han,86.44,,,False
+Test,AUROC,svm+mlp+han,85.17,1e-05,0.0022400000000000002,True
+Test,AUROC,xgboost+svm+mlp+han,86.17,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost,84.68,1e-05,0.0022400000000000002,True
+Test,Average Precision,svm,77.10000000000001,1e-05,0.0022400000000000002,True
+Test,Average Precision,mlp,81.21000000000001,1e-05,0.0022400000000000002,True
+Test,Average Precision,han,80.92,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+svm,83.91999999999999,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+mlp,85.17,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+han,85.98,0.03,1.0,False
+Test,Average Precision,svm+mlp,83.2,1e-05,0.0022400000000000002,True
+Test,Average Precision,svm+han,80.47,1e-05,0.0022400000000000002,True
+Test,Average Precision,mlp+han,84.75,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+svm+mlp,84.99,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+svm+han,85.17,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+mlp+han,86.33999999999999,,,False
+Test,Average Precision,svm+mlp+han,84.83000000000001,1e-05,0.0022400000000000002,True
+Test,Average Precision,xgboost+svm+mlp+han,85.98,2e-05,0.0022800000000000003,True
+Peptaid,Accuracy,xgboost,76.4,4e-05,0.0044,True
+Peptaid,Accuracy,svm,77.44,0.17134,1.0,False
+Peptaid,Accuracy,mlp,70.48,1e-05,0.0022400000000000002,True
+Peptaid,Accuracy,han,76.17,0.00623,0.4216,False
+Peptaid,Accuracy,xgboost+svm,77.5,0.03572,1.0,False
+Peptaid,Accuracy,xgboost+mlp,77.05,0.05029,1.0,False
+Peptaid,Accuracy,xgboost+han,77.7,0.08567,1.0,False
+Peptaid,Accuracy,svm+mlp,73.37,1e-05,0.0022400000000000002,True
+Peptaid,Accuracy,svm+han,75.49,3e-05,0.00333,True
+Peptaid,Accuracy,mlp+han,72.11,1e-05,0.0022400000000000002,True
+Peptaid,Accuracy,xgboost+svm+mlp,77.57,0.20331,1.0,False
+Peptaid,Accuracy,xgboost+svm+han,78.06,,,False
+Peptaid,Accuracy,xgboost+mlp+han,77.24,0.07146,1.0,False
+Peptaid,Accuracy,svm+mlp+han,74.77000000000001,1e-05,0.0022400000000000002,True
+Peptaid,Accuracy,xgboost+svm+mlp+han,77.73,0.27406,1.0,False
+Peptaid,Precision,xgboost,74.49,1e-05,0.0022400000000000002,True
+Peptaid,Precision,svm,75.98,1e-05,0.0022400000000000002,True
+Peptaid,Precision,mlp,65.23,1e-05,0.0022400000000000002,True
+Peptaid,Precision,han,79.25999999999999,7e-05,0.007279999999999999,True
+Peptaid,Precision,xgboost+svm,77.18,1e-05,0.0022400000000000002,True
+Peptaid,Precision,xgboost+mlp,76.09,1e-05,0.0022400000000000002,True
+Peptaid,Precision,xgboost+han,79.93,0.02763,1.0,False
+Peptaid,Precision,svm+mlp,70.44,1e-05,0.0022400000000000002,True
+Peptaid,Precision,svm+han,81.91000000000001,,,False
+Peptaid,Precision,mlp+han,70.95,1e-05,0.0022400000000000002,True
+Peptaid,Precision,xgboost+svm+mlp,76.27000000000001,1e-05,0.0022400000000000002,True
+Peptaid,Precision,xgboost+svm+han,79.55,0.00676,0.42588000000000004,False
+Peptaid,Precision,xgboost+mlp+han,78.03999999999999,0.00035,0.03115,False
+Peptaid,Precision,svm+mlp+han,73.72999999999999,1e-05,0.0022400000000000002,True
+Peptaid,Precision,xgboost+svm+mlp+han,78.23,0.00023,0.02116,False
+Peptaid,Recall,xgboost,70.53,0.27484,1.0,False
+Peptaid,Recall,svm,71.27,,,False
+Peptaid,Recall,mlp,70.53,0.31653,1.0,False
+Peptaid,Recall,han,62.11,1e-05,0.0022400000000000002,True
+Peptaid,Recall,xgboost+svm,69.42,0.04567,1.0,False
+Peptaid,Recall,xgboost+mlp,69.78999999999999,0.12654,1.0,False
+Peptaid,Recall,xgboost+han,65.88000000000001,1e-05,0.0022400000000000002,True
+Peptaid,Recall,svm+mlp,68.08999999999999,0.01191,0.6339600000000001,False
+Peptaid,Recall,svm+han,56.87,1e-05,0.0022400000000000002,True
+Peptaid,Recall,mlp+han,62.03999999999999,1e-05,0.0022400000000000002,True
+Peptaid,Recall,xgboost+svm+mlp,71.2,0.48697,1.0,False
+Peptaid,Recall,xgboost+svm+han,67.5,0.00018,0.01692,False
+Peptaid,Recall,xgboost+mlp+han,67.21000000000001,0.00048,0.04032,False
+Peptaid,Recall,svm+mlp+han,66.32000000000001,0.00013,0.01326,False
+Peptaid,Recall,xgboost+svm+mlp+han,68.46,0.00775,0.47926,False
+Peptaid,Micro F1-Score,xgboost,72.46000000000001,0.03554,1.0,False
+Peptaid,Micro F1-Score,svm,73.55000000000001,0.45939,1.0,False
+Peptaid,Micro F1-Score,mlp,67.78,1e-05,0.0022400000000000002,True
+Peptaid,Micro F1-Score,han,69.65,0.00027,0.02457,False
+Peptaid,Micro F1-Score,xgboost+svm,73.09,0.20713,1.0,False
+Peptaid,Micro F1-Score,xgboost+mlp,72.8,0.00478,0.33938,False
+Peptaid,Micro F1-Score,xgboost+han,72.23,0.02143,1.0,False
+Peptaid,Micro F1-Score,svm+mlp,69.25,1e-05,0.0022400000000000002,True
+Peptaid,Micro F1-Score,svm+han,67.13,1e-05,0.0022400000000000002,True
+Peptaid,Micro F1-Score,mlp+han,66.19,1e-05,0.0022400000000000002,True
+Peptaid,Micro F1-Score,xgboost+svm+mlp,73.64,,,False
+Peptaid,Micro F1-Score,xgboost+svm+han,73.03,0.19226,1.0,False
+Peptaid,Micro F1-Score,xgboost+mlp+han,72.22,0.00037,0.03256,False
+Peptaid,Micro F1-Score,svm+mlp+han,69.83,1e-05,0.0022400000000000002,True
+Peptaid,Micro F1-Score,xgboost+svm+mlp+han,73.02,0.04778,1.0,False
+Peptaid,Macro F1-Score,xgboost,67.52,0.00639,0.4216,False
+Peptaid,Macro F1-Score,svm,67.51,0.00959,0.53704,False
+Peptaid,Macro F1-Score,mlp,67.0,0.0008,0.064,False
+Peptaid,Macro F1-Score,han,71.76,,,False
+Peptaid,Macro F1-Score,xgboost+svm,67.53,0.00576,0.39744,False
+Peptaid,Macro F1-Score,xgboost+mlp,69.36,0.07503,1.0,False
+Peptaid,Macro F1-Score,xgboost+han,67.07,0.00232,0.17864,False
+Peptaid,Macro F1-Score,svm+mlp,68.17999999999999,0.01451,0.7400100000000001,False
+Peptaid,Macro F1-Score,svm+han,62.46000000000001,1e-05,0.0022400000000000002,True
+Peptaid,Macro F1-Score,mlp+han,66.59,0.00045,0.03825,False
+Peptaid,Macro F1-Score,xgboost+svm+mlp,70.41,0.20592,1.0,False
+Peptaid,Macro F1-Score,xgboost+svm+han,68.07,0.01191,0.6339600000000001,False
+Peptaid,Macro F1-Score,xgboost+mlp+han,68.96,0.03758,1.0,False
+Peptaid,Macro F1-Score,svm+mlp+han,69.64,0.08086,1.0,False
+Peptaid,Macro F1-Score,xgboost+svm+mlp+han,69.44,0.07248,1.0,False
+Peptaid,MCC,xgboost,51.9,1e-05,0.0022400000000000002,True
+Peptaid,MCC,svm,54.0,0.16446,1.0,False
+Peptaid,MCC,mlp,40.73,1e-05,0.0022400000000000002,True
+Peptaid,MCC,han,51.519999999999996,0.0081,0.48119999999999996,False
+Peptaid,MCC,xgboost+svm,54.08,0.02515,1.0,False
+Peptaid,MCC,xgboost+mlp,53.16,0.04513,1.0,False
+Peptaid,MCC,xgboost+han,54.59,0.09516,1.0,False
+Peptaid,MCC,svm+mlp,45.800000000000004,1e-05,0.0022400000000000002,True
+Peptaid,MCC,svm+han,50.63999999999999,0.0003,0.026999999999999996,False
+Peptaid,MCC,mlp+han,42.91,1e-05,0.0022400000000000002,True
+Peptaid,MCC,xgboost+svm+mlp,54.26,0.19271,1.0,False
+Peptaid,MCC,xgboost+svm+han,55.269999999999996,,,False
+Peptaid,MCC,xgboost+mlp+han,53.559999999999995,0.06532,1.0,False
+Peptaid,MCC,svm+mlp+han,48.46,1e-05,0.0022400000000000002,True
+Peptaid,MCC,xgboost+svm+mlp+han,54.55,0.25149,1.0,False
+Peptaid,AUROC,xgboost,84.61,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,svm,84.49,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,mlp,77.37,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,han,84.11,4e-05,0.0044,True
+Peptaid,AUROC,xgboost+svm,85.44,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,xgboost+mlp,84.2,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,xgboost+han,85.9,6e-05,0.0063,True
+Peptaid,AUROC,svm+mlp,81.89,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,svm+han,85.69,0.07256,1.0,False
+Peptaid,AUROC,mlp+han,80.97,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,xgboost+svm+mlp,85.00999999999999,4e-05,0.0044,True
+Peptaid,AUROC,xgboost+svm+han,86.22999999999999,,,False
+Peptaid,AUROC,xgboost+mlp+han,85.2,0.0005,0.0415,False
+Peptaid,AUROC,svm+mlp+han,83.35000000000001,1e-05,0.0022400000000000002,True
+Peptaid,AUROC,xgboost+svm+mlp+han,85.69,0.02486,1.0,False
+Peptaid,Average Precision,xgboost,82.03,0.03133,1.0,False
+Peptaid,Average Precision,svm,78.81,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,mlp,69.87,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,han,77.0,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,xgboost+svm,82.14,0.08193,1.0,False
+Peptaid,Average Precision,xgboost+mlp,81.63,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,xgboost+han,82.24000000000001,0.13071,1.0,False
+Peptaid,Average Precision,svm+mlp,77.63,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,svm+han,79.86999999999999,0.00017,0.01632,False
+Peptaid,Average Precision,mlp+han,75.71,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,xgboost+svm+mlp,82.33,0.00017,0.01632,False
+Peptaid,Average Precision,xgboost+svm+han,82.55,0.31476,1.0,False
+Peptaid,Average Precision,xgboost+mlp+han,82.17999999999999,0.00067,0.05494,False
+Peptaid,Average Precision,svm+mlp+han,79.25999999999999,1e-05,0.0022400000000000002,True
+Peptaid,Average Precision,xgboost+svm+mlp+han,82.77,,,False

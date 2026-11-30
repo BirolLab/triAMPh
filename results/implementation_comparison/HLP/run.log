@@ -1,0 +1,109 @@
+Building original graph inputs
+Running original HLP on all test pairs
+Running current HLP CLI on identical complete test inputs
+{
+  "Accuracy": 0.7356992383730352,
+  "Precision": 0.690522243713733,
+  "Recall": 0.8302325581395349,
+  "F1": 0.7539598732840549,
+  "MacroF1": 0.755077624558034,
+  "MCC": 0.4830472651230651,
+  "AUROC": 0.8244828742323648,
+  "AVP": 0.8092370464073739
+}
+Predictions saved to /projects/amp/triAMPh/triAMPh/results/implementation_comparison/HLP/new_predictions.csv
+Checking pooled features and graph topology
+{
+  "model": "HLP",
+  "rows": 6171,
+  "unique_pathogens": 18,
+  "old_macro_f1": 0.755077624558034,
+  "new_macro_f1": 0.755077624558034,
+  "max_absolute_probability_difference": 1.1920928955078125e-07,
+  "mean_absolute_probability_difference": 1.0616262386768955e-08,
+  "probabilities_exactly_equal": false,
+  "probabilities_equal_at_absolute_tolerance_1e_6": true,
+  "changed_labels": 0,
+  "threshold": 0.5,
+  "device": "cpu",
+  "torch_threads": 1,
+  "parameters": {
+    "meta_paths": [
+      [
+        "is_active",
+        "is_similar_g"
+      ],
+      [
+        "is_susceptable",
+        "is_similar_p"
+      ],
+      [
+        "is_similar_p",
+        "is_active"
+      ],
+      [
+        "is_similar_g",
+        "is_susceptable"
+      ],
+      [
+        "is_active",
+        "is_susceptable"
+      ],
+      [
+        "is_susceptable",
+        "is_active"
+      ]
+    ],
+    "han_in_size": 256,
+    "han_hidden_size": 64,
+    "han_num_heads": 4,
+    "han_dropout": 0.5,
+    "sem_att_size": 128,
+    "p_percentile": 15.0,
+    "g_percentile": 30.0,
+    "add_self_embeddings": false,
+    "add_self_loops": true
+  },
+  "current_defaults_match_original_selected_run_log": true,
+  "copied_weights_match_original_epoch_778_files": true,
+  "versions": {
+    "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+    "numpy": "2.2.6",
+    "pandas": "2.2.2",
+    "torch": "2.6.0+cu124",
+    "dgl": "1.1.3",
+    "sklearn": "1.6.1"
+  },
+  "legacy_adapters": [
+    "Loaded unchanged original model and test graph class with original constants/helpers wired explicitly.",
+    "Removed 9 informational logger.info lines with Python-3.12-only f-string syntax to execute on Python 3.10; computational code was unchanged.",
+    "Routed remaining diagnostic logging through the standard logging module because loguru is unavailable.",
+    "Split the same labeled test CSV into the positive/negative files required by the old loader; split the same message-passing CSV likewise (negative context is empty).",
+    "Read historical parameters independently from the original selected run log; asserted that current defaults match and both copied weights match the original epoch-778 files by SHA-256.",
+    "np.concat alias replaced by equivalent np.concatenate: False.",
+    "Captured per-pair scores from the original forward pass and aligned by ID/Pathogens; the old evaluator only prints metrics.",
+    "Captured current CLI probabilities before CSV serialization to avoid serialization roundoff in the comparison."
+  ],
+  "pooled_feature_max_differences": {
+    "peptides": 2.86102294921875e-06,
+    "genomes": 1.049041748046875e-05
+  },
+  "graph_edges": {
+    "is_active": {
+      "old": 3010,
+      "new": 3010,
+      "symmetric_difference": 0
+    },
+    "is_similar_p": {
+      "old": 826616,
+      "new": 826614,
+      "symmetric_difference": 2
+    },
+    "is_similar_g": {
+      "old": 92,
+      "new": 92,
+      "symmetric_difference": 0
+    }
+  },
+  "archived_old_source_directory": "/projects/amp/triAMPh/triAMPh/results/implementation_comparison/HLP/reference_source/HLP"
+}

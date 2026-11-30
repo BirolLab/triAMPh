@@ -1,0 +1,427 @@
+ID	Strain Type	Class	Predictive value
+RaCa1T8KN20KD19Kt1_29	Enterococcus faecalis ATCC 29212	Not Active	0.69
+RaCa3T8KT9KG27KG28Kt1_29	Enterococcus faecalis ATCC 29212	Not Active	0.66
+RaCa1T8KN20KD19Kt1_23	Enterococcus faecalis ATCC 29212	Not Active	0.75
+RaCa3T5KT8KS12C23SKt1_23	Enterococcus faecalis ATCC 29212	Active	0.56
+RaCa5D8KM24RD18Kt1_22	Enterococcus faecalis ATCC 29212	Not Active	0.77
+RaCa5D8KM24RD18Kt1_28	Enterococcus faecalis ATCC 29212	Not Active	0.72
+RaCa5T12KD8KD18Kt1_22	Enterococcus faecalis ATCC 29212	Not Active	0.83
+RaCa5T12KD8KM24Rt1_28	Enterococcus faecalis ATCC 29212	Not Active	0.77
+RaCa7P7RT15KC18St1_18	Enterococcus faecalis ATCC 29212	Active	0.52
+RaCa7P7RT15KY17KP14Kt1_18	Enterococcus faecalis ATCC 29212	Active	0.63
+RaCa7P7RT15KY17KP3Rt1_18	Enterococcus faecalis ATCC 29212	Active	0.66
+RaCa7P7RY17KT15KC18St1_18	Enterococcus faecalis ATCC 29212	Active	0.52
+RaCa7Y17KP14KC18St1_18	Enterococcus faecalis ATCC 29212	Active	0.54
+RaCa7Y17KP14KT15KC18St1_18	Enterococcus faecalis ATCC 29212	Active	0.5
+RaCa7Y17KP14KT15Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.53
+AgSt1	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20316.0	Enterococcus faecalis ATCC 29212	Not Active	0.72
+ArTh1	Enterococcus faecalis ATCC 29212	Active	0.61
+CCH64	Enterococcus faecalis ATCC 29212	Not Active	0.86
+CCH65	Enterococcus faecalis ATCC 29212	Not Active	0.85
+CCH74	Enterococcus faecalis ATCC 29212	Not Active	0.88
+CCH76	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CLIB_denovo3	Enterococcus faecalis ATCC 29212	Not Active	0.55
+CLIB1011	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CLIB1014	Enterococcus faecalis ATCC 29212	Not Active	0.56
+CLIB1027	Enterococcus faecalis ATCC 29212	Not Active	0.85
+DeNo1005	Enterococcus faecalis ATCC 29212	Active	0.66
+DeNo1016	Enterococcus faecalis ATCC 29212	Not Active	0.77
+DeNo1017	Enterococcus faecalis ATCC 29212	Not Active	0.8
+DeNo1018	Enterococcus faecalis ATCC 29212	Active	0.56
+DeNo1021	Enterococcus faecalis ATCC 29212	Active	0.73
+DeNo1024	Enterococcus faecalis ATCC 29212	Active	0.52
+DeNo1031	Enterococcus faecalis ATCC 29212	Active	0.52
+Gly_TeBi1	Enterococcus faecalis ATCC 29212	Not Active	0.64
+20373.0	Enterococcus faecalis ATCC 29212	Not Active	0.57
+LiVe2S11K	Enterococcus faecalis ATCC 29212	Not Active	0.6
+LoGi1	Enterococcus faecalis ATCC 29212	Active	0.92
+20384.0	Enterococcus faecalis ATCC 29212	Not Active	0.66
+OdMa2G16K	Enterococcus faecalis ATCC 29212	Not Active	0.78
+OdMa2G5R	Enterococcus faecalis ATCC 29212	Not Active	0.63
+dbAMP_03078	Enterococcus faecalis ATCC 29212	Not Active	0.75
+dbAMP_03634	Enterococcus faecalis ATCC 29212	Not Active	0.76
+dbAMP_03638	Enterococcus faecalis ATCC 29212	Not Active	0.77
+20390.0	Enterococcus faecalis ATCC 29212	Not Active	0.74
+OrSa3	Enterococcus faecalis ATCC 29212	Not Active	0.75
+20395.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+20401.0	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20407.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CLIB1023	Enterococcus faecalis ATCC 29212	Active	0.66
+PoAn1	Enterococcus faecalis ATCC 29212	Not Active	0.55
+dbAMP_02171	Enterococcus faecalis ATCC 29212	Not Active	0.85
+dbAMP_20914	Enterococcus faecalis ATCC 29212	Not Active	0.84
+RaCa2A19K	Enterococcus faecalis ATCC 29212	Not Active	0.83
+RaCa2A19KI4K	Enterococcus faecalis ATCC 29212	Not Active	0.6
+RaCa2A19KI4KP3R	Enterococcus faecalis ATCC 29212	Active	0.53
+RaCa2C18SC24S	Enterococcus faecalis ATCC 29212	Active	0.58
+RaCa2C24S	Enterococcus faecalis ATCC 29212	Not Active	0.66
+RaCa2I4K	Enterococcus faecalis ATCC 29212	Not Active	0.8
+RaCa2I4KT21KA19K	Enterococcus faecalis ATCC 29212	Not Active	0.51
+RaCa2P14K	Enterococcus faecalis ATCC 29212	Not Active	0.84
+RaCa2P3RI4KS15Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.59
+RaCa2P3RS15Kt1_18	Enterococcus faecalis ATCC 29212	Active	0.52
+RaCa2S15K	Enterococcus faecalis ATCC 29212	Not Active	0.82
+Ran4F4K	Enterococcus faecalis ATCC 29212	Not Active	0.8
+Ran4F4KS19K	Enterococcus faecalis ATCC 29212	Not Active	0.53
+Ran4P3R	Enterococcus faecalis ATCC 29212	Not Active	0.59
+Ran4P3RF4K	Enterococcus faecalis ATCC 29212	Active	0.53
+Ran4S15K	Enterococcus faecalis ATCC 29212	Not Active	0.81
+Ran4S15KF4K	Enterococcus faecalis ATCC 29212	Active	0.51
+Ran4S15KS19K	Enterococcus faecalis ATCC 29212	Not Active	0.69
+Ran4S19K	Enterococcus faecalis ATCC 29212	Not Active	0.83
+SaCe1	Enterococcus faecalis ATCC 29212	Active	0.52
+SaCe2	Enterococcus faecalis ATCC 29212	Not Active	0.6
+TaCu1	Enterococcus faecalis ATCC 29212	Not Active	0.56
+20325.0	Enterococcus faecalis ATCC 29212	Not Active	0.6
+TeBi1D11K	Enterococcus faecalis ATCC 29212	Not Active	0.52
+TeBi1G21K	Enterococcus faecalis ATCC 29212	Not Active	0.57
+TeBi1P5K	Enterococcus faecalis ATCC 29212	Not Active	0.52
+TeBi1V14K	Enterococcus faecalis ATCC 29212	Not Active	0.62
+20330.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+WiCa1	Enterococcus faecalis ATCC 29212	Not Active	0.57
+CCH100	Enterococcus faecalis ATCC 29212	Not Active	0.67
+CCH106	Enterococcus faecalis ATCC 29212	Not Active	0.86
+Ran4P3RF4KS15Kt1_18	Enterococcus faecalis ATCC 29212	Active	0.52
+ScCh1	Enterococcus faecalis ATCC 29212	Not Active	0.85
+AmMa1A12K	Enterococcus faecalis ATCC 29212	Not Active	0.76
+AmMa1Q8K	Enterococcus faecalis ATCC 29212	Not Active	0.74
+AmMa1T5K	Enterococcus faecalis ATCC 29212	Not Active	0.77
+CCH66	Enterococcus faecalis ATCC 29212	Not Active	0.84
+OdMa2G19K	Enterococcus faecalis ATCC 29212	Not Active	0.73
+RaCa3S12Kt1_29	Enterococcus faecalis ATCC 29212	Not Active	0.63
+RaCa3T5KT8KS12Kt1_29	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CCH49	Enterococcus faecalis ATCC 29212	Not Active	0.8
+CCH62	Enterococcus faecalis ATCC 29212	Not Active	0.86
+CLIB_denovo5	Enterococcus faecalis ATCC 29212	Active	0.54
+CLIB_denovo6	Enterococcus faecalis ATCC 29212	Not Active	0.6
+CLIB1020	Enterococcus faecalis ATCC 29212	Not Active	0.54
+DeNo1007	Enterococcus faecalis ATCC 29212	Active	0.58
+OdMa2L3R	Enterococcus faecalis ATCC 29212	Not Active	0.67
+Ran4F4KT21K	Enterococcus faecalis ATCC 29212	Not Active	0.52
+CCH29	Enterococcus faecalis ATCC 29212	Not Active	0.63
+20318.0	Enterococcus faecalis ATCC 29212	Not Active	0.64
+TeBi1A19K	Enterococcus faecalis ATCC 29212	Not Active	0.59
+OxRu1	Enterococcus faecalis ATCC 29212	Not Active	0.62
+CLIB1015	Enterococcus faecalis ATCC 29212	Not Active	0.82
+AeAe1	Enterococcus faecalis ATCC 29212	Not Active	0.51
+AgIp1	Enterococcus faecalis ATCC 29212	Not Active	0.62
+AgIp2	Enterococcus faecalis ATCC 29212	Not Active	0.78
+AmMa1A21K	Enterococcus faecalis ATCC 29212	Not Active	0.72
+AnGa1	Enterococcus faecalis ATCC 29212	Not Active	0.77
+AnGa2	Enterococcus faecalis ATCC 29212	Not Active	0.63
+ApCa1	Enterococcus faecalis ATCC 29212	Not Active	0.55
+ApCa2	Enterococcus faecalis ATCC 29212	Not Active	0.58
+ApCa3	Enterococcus faecalis ATCC 29212	Not Active	0.58
+ApCa4	Enterococcus faecalis ATCC 29212	Not Active	0.54
+ApCe1G5R	Enterococcus faecalis ATCC 29212	Not Active	0.71
+ApCe1L22R	Enterococcus faecalis ATCC 29212	Not Active	0.7
+ApCe1P9R	Enterococcus faecalis ATCC 29212	Not Active	0.72
+ApCe1V10R	Enterococcus faecalis ATCC 29212	Not Active	0.7
+ApCe1Y3R	Enterococcus faecalis ATCC 29212	Not Active	0.75
+20355.0	Enterococcus faecalis ATCC 29212	Not Active	0.76
+20356.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+20357.0	Enterococcus faecalis ATCC 29212	Not Active	0.59
+20358.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+20359.0	Enterococcus faecalis ATCC 29212	Not Active	0.65
+ArTh2	Enterococcus faecalis ATCC 29212	Not Active	0.65
+ArTh4	Enterococcus faecalis ATCC 29212	Not Active	0.64
+ArTh5	Enterococcus faecalis ATCC 29212	Not Active	0.8
+AsGo2	Enterococcus faecalis ATCC 29212	Not Active	0.78
+20360.0	Enterococcus faecalis ATCC 29212	Not Active	0.81
+20361.0	Enterococcus faecalis ATCC 29212	Not Active	0.8
+20362.0	Enterococcus faecalis ATCC 29212	Not Active	0.69
+20363.0	Enterococcus faecalis ATCC 29212	Not Active	0.66
+20364.0	Enterococcus faecalis ATCC 29212	Not Active	0.69
+20329.0	Enterococcus faecalis ATCC 29212	Not Active	0.67
+BoMo1	Enterococcus faecalis ATCC 29212	Not Active	0.59
+BoMo2	Enterococcus faecalis ATCC 29212	Not Active	0.65
+BoMo3	Enterococcus faecalis ATCC 29212	Not Active	0.81
+BoMo6	Enterococcus faecalis ATCC 29212	Not Active	0.65
+20366.0	Enterococcus faecalis ATCC 29212	Not Active	0.51
+20367.0	Enterococcus faecalis ATCC 29212	Not Active	0.54
+CaCa2A12K	Enterococcus faecalis ATCC 29212	Active	0.63
+CaCa2D21K	Enterococcus faecalis ATCC 29212	Active	0.74
+CaCa2H9K	Enterococcus faecalis ATCC 29212	Active	0.66
+CaCa2T4K	Enterococcus faecalis ATCC 29212	Active	0.68
+CaCa2W22K	Enterococcus faecalis ATCC 29212	Active	0.63
+20369.0	Enterococcus faecalis ATCC 29212	Active	0.55
+CaCa4A6R	Enterococcus faecalis ATCC 29212	Active	0.54
+CaCa4C10R	Enterococcus faecalis ATCC 29212	Not Active	0.51
+CaCa4F5K	Enterococcus faecalis ATCC 29212	Not Active	0.55
+CaCa4T7R	Enterococcus faecalis ATCC 29212	Not Active	0.54
+CCH1	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CCH10	Enterococcus faecalis ATCC 29212	Not Active	0.75
+CCH101	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CCH102	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CCH105	Enterococcus faecalis ATCC 29212	Not Active	0.75
+CCH107	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CCH108	Enterococcus faecalis ATCC 29212	Not Active	0.63
+CCH109	Enterococcus faecalis ATCC 29212	Not Active	0.79
+CCH11	Enterococcus faecalis ATCC 29212	Not Active	0.53
+CCH111	Enterococcus faecalis ATCC 29212	Not Active	0.51
+CCH13	Enterococcus faecalis ATCC 29212	Not Active	0.61
+CCH14	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH15	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH16	Enterococcus faecalis ATCC 29212	Not Active	0.66
+CCH17	Enterococcus faecalis ATCC 29212	Not Active	0.66
+CCH19	Enterococcus faecalis ATCC 29212	Active	0.55
+CCH2	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CCH20	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH21	Enterococcus faecalis ATCC 29212	Not Active	0.62
+CCH22	Enterococcus faecalis ATCC 29212	Not Active	0.76
+CCH23	Enterococcus faecalis ATCC 29212	Not Active	0.825
+CCH24	Enterococcus faecalis ATCC 29212	Active	0.5
+CCH25	Enterococcus faecalis ATCC 29212	Not Active	0.61
+CCH27	Enterococcus faecalis ATCC 29212	Not Active	0.76
+CCH28	Enterococcus faecalis ATCC 29212	Active	0.66
+CCH3	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH31	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CCH32	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH34	Enterococcus faecalis ATCC 29212	Not Active	0.71
+CCH36	Enterococcus faecalis ATCC 29212	Not Active	0.54
+CCH37	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH39	Enterococcus faecalis ATCC 29212	Not Active	0.65
+CCH4	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CCH40	Enterococcus faecalis ATCC 29212	Not Active	0.52
+CCH41	Enterococcus faecalis ATCC 29212	Active	0.55
+CCH42	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CCH43	Enterococcus faecalis ATCC 29212	Not Active	0.59
+CCH44	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CCH46	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH47	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CCH48	Enterococcus faecalis ATCC 29212	Not Active	0.89
+CCH50	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH51	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH52	Enterococcus faecalis ATCC 29212	Not Active	0.66
+CCH55	Enterococcus faecalis ATCC 29212	Not Active	0.67
+CCH56	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CCH57	Enterococcus faecalis ATCC 29212	Not Active	0.92
+CCH59	Enterococcus faecalis ATCC 29212	Not Active	0.72
+CCH6	Enterococcus faecalis ATCC 29212	Not Active	0.75
+CCH60	Enterococcus faecalis ATCC 29212	Not Active	0.74
+CCH61	Enterococcus faecalis ATCC 29212	Not Active	0.71
+CCH63	Enterococcus faecalis ATCC 29212	Not Active	0.82
+CCH67	Enterococcus faecalis ATCC 29212	Not Active	0.67
+CCH68	Enterococcus faecalis ATCC 29212	Not Active	0.78
+CCH69	Enterococcus faecalis ATCC 29212	Not Active	0.81
+CCH7	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CCH70	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CCH71	Enterococcus faecalis ATCC 29212	Not Active	0.6
+CCH72	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CCH75	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH77	Enterococcus faecalis ATCC 29212	Not Active	0.74
+CCH78	Enterococcus faecalis ATCC 29212	Not Active	0.7
+CCH79	Enterococcus faecalis ATCC 29212	Not Active	0.61
+CCH8	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH80	Enterococcus faecalis ATCC 29212	Not Active	0.82
+CCH82	Enterococcus faecalis ATCC 29212	Not Active	0.83
+CCH83	Enterococcus faecalis ATCC 29212	Not Active	0.53
+dbAMP_20918	Enterococcus faecalis ATCC 29212	Not Active	0.86
+CCH85	Enterococcus faecalis ATCC 29212	Not Active	0.75
+CCH86	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CCH88	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CCH9	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CCH90	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CCH91	Enterococcus faecalis ATCC 29212	Not Active	0.91
+CCH92	Enterococcus faecalis ATCC 29212	Not Active	0.76
+CCH93	Enterococcus faecalis ATCC 29212	Not Active	0.61
+CCH94	Enterococcus faecalis ATCC 29212	Not Active	0.66
+CCH96	Enterococcus faecalis ATCC 29212	Not Active	0.67
+CCH97	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CCH98	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CCH99	Enterococcus faecalis ATCC 29212	Not Active	0.63
+CLIB_deno36	Enterococcus faecalis ATCC 29212	Active	0.5
+CLIB_deno38	Enterococcus faecalis ATCC 29212	Not Active	0.66
+CLIB_denovo1	Enterococcus faecalis ATCC 29212	Not Active	0.62
+CLIB_denovo15	Enterococcus faecalis ATCC 29212	Active	0.5
+CLIB_denovo16	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CLIB_denovo2	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CLIB_denovo20	Enterococcus faecalis ATCC 29212	Not Active	0.54
+CLIB_denovo26	Enterococcus faecalis ATCC 29212	Not Active	0.55
+CLIB_denovo39	Enterococcus faecalis ATCC 29212	Not Active	0.53
+CLIB_denovo4	Enterococcus faecalis ATCC 29212	Not Active	0.53
+CLIB_denovo8	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CLIB_denovo9	Enterococcus faecalis ATCC 29212	Not Active	0.55
+CLIB1001	Enterococcus faecalis ATCC 29212	Active	0.57
+CLIB1004	Enterococcus faecalis ATCC 29212	Not Active	0.65
+CLIB1005	Enterococcus faecalis ATCC 29212	Not Active	0.63
+CLIB1006	Enterococcus faecalis ATCC 29212	Not Active	0.65
+CLIB1007	Enterococcus faecalis ATCC 29212	Not Active	0.64
+CLIB1012	Enterococcus faecalis ATCC 29212	Not Active	0.75
+CLIB1017	Enterococcus faecalis ATCC 29212	Active	0.63
+CLIB1018	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CLIB1021	Enterococcus faecalis ATCC 29212	Not Active	0.68
+CLIB1025	Enterococcus faecalis ATCC 29212	Not Active	0.62
+CLIB1028	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CLIB1029	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CLIB1031	Enterococcus faecalis ATCC 29212	Not Active	0.72
+CLIB1032	Enterococcus faecalis ATCC 29212	Not Active	0.76
+CLIB1033	Enterococcus faecalis ATCC 29212	Not Active	0.86
+CLIB1035	Enterococcus faecalis ATCC 29212	Not Active	0.73
+CLIB1036	Enterococcus faecalis ATCC 29212	Not Active	0.69
+CLIB1037	Enterococcus faecalis ATCC 29212	Not Active	0.86
+CoFl1	Enterococcus faecalis ATCC 29212	Not Active	0.53
+CoQu1	Enterococcus faecalis ATCC 29212	Not Active	0.58
+CoQu2	Enterococcus faecalis ATCC 29212	Active	0.61
+CoQu3	Enterococcus faecalis ATCC 29212	Not Active	0.63
+DeNo1001	Enterococcus faecalis ATCC 29212	Not Active	0.67
+DeNo1002	Enterococcus faecalis ATCC 29212	Active	0.53
+DeNo1010	Enterococcus faecalis ATCC 29212	Not Active	0.56
+DeNo1015	Enterococcus faecalis ATCC 29212	Not Active	0.65
+DeNo1019	Enterococcus faecalis ATCC 29212	Not Active	0.59
+DeNo1020	Enterococcus faecalis ATCC 29212	Not Active	0.66
+DeNo1025	Enterococcus faecalis ATCC 29212	Not Active	0.77
+DeNo1027	Enterococcus faecalis ATCC 29212	Not Active	0.51
+DeNo1028	Enterococcus faecalis ATCC 29212	Not Active	0.75
+DeNo1030	Enterococcus faecalis ATCC 29212	Not Active	0.55
+DeNo1032	Enterococcus faecalis ATCC 29212	Not Active	0.74
+DeNo1033	Enterococcus faecalis ATCC 29212	Not Active	0.91
+DeNo1034	Enterococcus faecalis ATCC 29212	Active	0.52
+DeNo1035	Enterococcus faecalis ATCC 29212	Not Active	0.6
+DeNo1036	Enterococcus faecalis ATCC 29212	Not Active	0.68
+DeNo1038	Enterococcus faecalis ATCC 29212	Not Active	0.72
+DeNo1041	Enterococcus faecalis ATCC 29212	Not Active	0.61
+DeNo1042	Enterococcus faecalis ATCC 29212	Not Active	0.71
+DeNo1044	Enterococcus faecalis ATCC 29212	Not Active	0.71
+DeNo1046	Enterococcus faecalis ATCC 29212	Active	0.61
+DeNo1047	Enterococcus faecalis ATCC 29212	Active	0.53
+DeNo1048	Enterococcus faecalis ATCC 29212	Active	0.6
+DeNo1050	Enterococcus faecalis ATCC 29212	Not Active	0.56
+DeNo1051	Enterococcus faecalis ATCC 29212	Not Active	0.64
+DeNo1052	Enterococcus faecalis ATCC 29212	Not Active	0.69
+DeNo1053	Enterococcus faecalis ATCC 29212	Not Active	0.52
+DeNo1054	Enterococcus faecalis ATCC 29212	Not Active	0.71
+DeNo1055	Enterococcus faecalis ATCC 29212	Active	0.57
+DeNo1058	Enterococcus faecalis ATCC 29212	Not Active	0.58
+20371.0	Enterococcus faecalis ATCC 29212	Not Active	0.57
+DrEr1	Enterococcus faecalis ATCC 29212	Not Active	0.66
+DrMe10	Enterococcus faecalis ATCC 29212	Not Active	0.67
+DrMe11	Enterococcus faecalis ATCC 29212	Not Active	0.8
+DrMe4	Enterococcus faecalis ATCC 29212	Not Active	0.69
+DrMe5	Enterococcus faecalis ATCC 29212	Active	0.54
+DrMe8	Enterococcus faecalis ATCC 29212	Not Active	0.74
+DrSe1	Enterococcus faecalis ATCC 29212	Not Active	0.69
+GaGa1	Enterococcus faecalis ATCC 29212	Not Active	0.57
+GaGa3	Enterococcus faecalis ATCC 29212	Not Active	0.56
+GoBa1	Enterococcus faecalis ATCC 29212	Not Active	0.7
+KlLa1	Enterococcus faecalis ATCC 29212	Not Active	0.78
+20372.0	Enterococcus faecalis ATCC 29212	Not Active	0.66
+LiVe2I5K	Enterococcus faecalis ATCC 29212	Not Active	0.74
+MaPo1	Enterococcus faecalis ATCC 29212	Not Active	0.54
+MyGu1L14K	Enterococcus faecalis ATCC 29212	Active	0.59
+20377.0	Enterococcus faecalis ATCC 29212	Not Active	0.74
+20378.0	Enterococcus faecalis ATCC 29212	Not Active	0.67
+NaVi3L4K	Enterococcus faecalis ATCC 29212	Not Active	0.54
+NaVi3L6R	Enterococcus faecalis ATCC 29212	Active	0.58
+NaVi3W7K	Enterococcus faecalis ATCC 29212	Not Active	0.55
+20380.0	Enterococcus faecalis ATCC 29212	Not Active	0.66
+dbAMP_03467	Enterococcus faecalis ATCC 29212	Not Active	0.76
+dbAMP_02673	Enterococcus faecalis ATCC 29212	Not Active	0.74
+20386.0	Enterococcus faecalis ATCC 29212	Not Active	0.73
+20388.0	Enterococcus faecalis ATCC 29212	Not Active	0.71
+20389.0	Enterococcus faecalis ATCC 29212	Not Active	0.74
+20391.0	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20392.0	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20393.0	Enterococcus faecalis ATCC 29212	Active	0.59
+OnMy1	Enterococcus faecalis ATCC 29212	Not Active	0.54
+OrSa5	Enterococcus faecalis ATCC 29212	Not Active	0.61
+PaVa1H13K	Enterococcus faecalis ATCC 29212	Not Active	0.72
+PaVa1H13R	Enterococcus faecalis ATCC 29212	Not Active	0.67
+PaVa1P2R	Enterococcus faecalis ATCC 29212	Not Active	0.74
+PaVa1P4K	Enterococcus faecalis ATCC 29212	Not Active	0.64
+PaVa1Q5K	Enterococcus faecalis ATCC 29212	Not Active	0.62
+PaVa1Q6R	Enterococcus faecalis ATCC 29212	Not Active	0.7
+PaVa1V7R	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20332.0	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20333.0	Enterococcus faecalis ATCC 29212	Not Active	0.8
+20319.0	Enterococcus faecalis ATCC 29212	Not Active	0.87
+dbAMP_03098	Enterococcus faecalis ATCC 29212	Not Active	0.82
+20396.0	Enterococcus faecalis ATCC 29212	Not Active	0.82
+20397.0	Enterococcus faecalis ATCC 29212	Not Active	0.72
+20398.0	Enterococcus faecalis ATCC 29212	Not Active	0.89
+20323.0	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20399.0	Enterococcus faecalis ATCC 29212	Not Active	0.74
+20400.0	Enterococcus faecalis ATCC 29212	Not Active	0.61
+20402.0	Enterococcus faecalis ATCC 29212	Not Active	0.51
+PeNi4G10R	Enterococcus faecalis ATCC 29212	Not Active	0.62
+PeNi4G4K	Enterococcus faecalis ATCC 29212	Not Active	0.65
+PeNi4L7R	Enterococcus faecalis ATCC 29212	Not Active	0.69
+PeNi4V13K	Enterococcus faecalis ATCC 29212	Not Active	0.63
+PeNi4V9R	Enterococcus faecalis ATCC 29212	Not Active	0.66
+20404.0	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20405.0	Enterococcus faecalis ATCC 29212	Not Active	0.59
+20321.0	Enterococcus faecalis ATCC 29212	Not Active	0.78
+PlVi2	Enterococcus faecalis ATCC 29212	Not Active	0.59
+20327.0	Enterococcus faecalis ATCC 29212	Not Active	0.77
+20328.0	Enterococcus faecalis ATCC 29212	Not Active	0.62
+RaCa1C23St1_23	Enterococcus faecalis ATCC 29212	Not Active	0.9
+RaCa1C29St1_29	Enterococcus faecalis ATCC 29212	Not Active	0.88
+RaCa1D12Kt1_23	Enterococcus faecalis ATCC 29212	Not Active	0.81
+RaCa1t1_29	Enterococcus faecalis ATCC 29212	Not Active	0.89
+RaCa2C18St1_18	Enterococcus faecalis ATCC 29212	Not Active	0.67
+RaCa2t1_18	Enterococcus faecalis ATCC 29212	Not Active	0.77
+RaCa3C29St1_29	Enterococcus faecalis ATCC 29212	Not Active	0.73
+RaCa3S12KC23St1_23	Enterococcus faecalis ATCC 29212	Not Active	0.71
+RaCa3T5KT8KC23St1_23	Enterococcus faecalis ATCC 29212	Not Active	0.55
+RaCa3T5KT8KS12Kt1_23	Enterococcus faecalis ATCC 29212	Not Active	0.51
+RaCa3T5KT8Kt1_23	Enterococcus faecalis ATCC 29212	Not Active	0.55
+RaCa5D8KI5KD18Rt1_22	Enterococcus faecalis ATCC 29212	Not Active	0.69
+RaCa5D8KI5KD18Rt1_28	Enterococcus faecalis ATCC 29212	Not Active	0.68
+RaCa5D8KI5KM24Rt1_28	Enterococcus faecalis ATCC 29212	Not Active	0.72
+RaCa5t1_22	Enterococcus faecalis ATCC 29212	Not Active	0.96
+RaCa7G25R	Enterococcus faecalis ATCC 29212	Not Active	0.64
+RaCa7L8KG25R	Enterococcus faecalis ATCC 29212	Not Active	0.63
+RaCa7L8KG25RR4K	Enterococcus faecalis ATCC 29212	Not Active	0.67
+RaCa7L8KG25RR4Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.76
+RaCa7L8KG25Rt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.79
+RaCa7N10K	Enterococcus faecalis ATCC 29212	Not Active	0.75
+RaCa7P7K	Enterococcus faecalis ATCC 29212	Not Active	0.72
+RaCa7P7KG25R	Enterococcus faecalis ATCC 29212	Not Active	0.54
+RaCa7P7KG25RR4K	Enterococcus faecalis ATCC 29212	Not Active	0.65
+RaCa7P7KN10K	Enterococcus faecalis ATCC 29212	Not Active	0.65
+RaCa7P7KN10Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.69
+RaCa7P7KN10KY17K	Enterococcus faecalis ATCC 29212	Not Active	0.54
+RaCa7P7R	Enterococcus faecalis ATCC 29212	Not Active	0.61
+RaCa7P7RT15Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.59
+RaCa7P7RY17K	Enterococcus faecalis ATCC 29212	Not Active	0.53
+RaCa7P7RY17KT15K	Enterococcus faecalis ATCC 29212	Not Active	0.55
+RaCa7S23R	Enterococcus faecalis ATCC 29212	Not Active	0.64
+RaCa7t1_18	Enterococcus faecalis ATCC 29212	Not Active	0.72
+RaCa7T15K	Enterococcus faecalis ATCC 29212	Not Active	0.69
+RaCa7Y17K	Enterococcus faecalis ATCC 29212	Not Active	0.58
+RaCa7Y17KP14K	Enterococcus faecalis ATCC 29212	Not Active	0.52
+RaCa7Y17KP14Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.59
+RaCa7Y17KP14KT15K	Enterococcus faecalis ATCC 29212	Not Active	0.57
+RaCa7Y17KP7KT15K	Enterococcus faecalis ATCC 29212	Not Active	0.55
+RaCa7Y17KT15K	Enterococcus faecalis ATCC 29212	Not Active	0.59
+RaCa7Y17KT15Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.66
+Ran4F4KV20KS15Kt1_18	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20441.0	Enterococcus faecalis ATCC 29212	Not Active	0.74
+20442.0	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20450.0	Enterococcus faecalis ATCC 29212	Not Active	0.54
+20453.0	Enterococcus faecalis ATCC 29212	Not Active	0.77
+20322.0	Enterococcus faecalis ATCC 29212	Not Active	0.79
+20457.0	Enterococcus faecalis ATCC 29212	Not Active	0.55
+ScMu1	Enterococcus faecalis ATCC 29212	Not Active	0.83
+SpOl1	Enterococcus faecalis ATCC 29212	Not Active	0.79
+TeBi1V9K	Enterococcus faecalis ATCC 29212	Not Active	0.67
+20326.0	Enterococcus faecalis ATCC 29212	Not Active	0.53
+TeRu4F28K	Enterococcus faecalis ATCC 29212	Not Active	0.65
+TrSc1	Enterococcus faecalis ATCC 29212	Not Active	0.74
+TrVe1	Enterococcus faecalis ATCC 29212	Not Active	0.78
+20336.0	Enterococcus faecalis ATCC 29212	Not Active	0.68
+VeVe1	Enterococcus faecalis ATCC 29212	Not Active	0.87
+ViVi1	Enterococcus faecalis ATCC 29212	Not Active	0.71
+XeLa1	Enterococcus faecalis ATCC 29212	Not Active	0.7
+XeLa4	Enterococcus faecalis ATCC 29212	Not Active	0.75
+XeLa5	Enterococcus faecalis ATCC 29212	Not Active	0.9
+ZiVi1	Enterococcus faecalis ATCC 29212	Not Active	0.63
+DeNo1040	Enterococcus faecalis ATCC 29212	Not Active	0.65
+DeNo1057	Enterococcus faecalis ATCC 29212	Active	0.5
+ArTh7	Enterococcus faecalis ATCC 29212	Not Active	0.67
+LySt1	Enterococcus faecalis ATCC 29212	Active	0.56
+MaPo2	Enterococcus faecalis ATCC 29212	Not Active	0.66
+MyGu1Y11K	Enterococcus faecalis ATCC 29212	Active	0.68
+20403.0	Enterococcus faecalis ATCC 29212	Not Active	0.61
+ArTh3	Enterococcus faecalis ATCC 29212	Not Active	0.62

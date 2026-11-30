@@ -1,0 +1,21 @@
+test_help_from_outside_repository (test_ensemble.EnsembleCliTests) ... ok
+test_invalid_meta_learner_feature_count_and_classes (test_ensemble.EnsembleWorkflowTests) ... ok
+test_labeled_testing_and_unlabeled_prediction (test_ensemble.EnsembleWorkflowTests) ... ok
+test_rejects_overlapping_meta_train_and_validation_pairs (test_ensemble.EnsembleWorkflowTests) ... ok
+test_reload_preserves_feature_order_pair_order_duplicates_and_threshold (test_ensemble.EnsembleWorkflowTests) ... ok
+test_saved_bundle_remains_loadable_after_moving_its_directory (test_ensemble.EnsembleWorkflowTests) ... ok
+test_training_saves_only_meta_learner_and_honors_validation (test_ensemble.EnsembleWorkflowTests) ... ok
+test_cli_help_outside_repository (test_predictors.PredictorTests) ... ok
+test_hlp_query_leakage_and_degenerate_graph (test_predictors.PredictorTests) ... ok
+test_hlp_rejects_validation_links_in_training_context (test_predictors.PredictorTests) ... ok
+test_hlp_round_trip (test_predictors.PredictorTests) ... ok
+test_identifiers_order_and_missing_embeddings (test_predictors.PredictorTests) ... ok
+test_labels_and_single_class_metrics (test_predictors.PredictorTests) ... ok
+test_mlp_round_trip_and_singleton_training_batch (test_predictors.PredictorTests) ... ok
+test_svm_round_trip (test_predictors.PredictorTests) ... ok
+test_xgboost_round_trip (test_predictors.PredictorTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 16.184s
+
+OK

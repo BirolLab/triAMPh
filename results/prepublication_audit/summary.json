@@ -1,0 +1,189 @@
+{
+  "status": "passed_documented_cpu_workflow",
+  "scope": "Published predictor code, all README commands/local links, current data splits and embeddings, selected weights, and optional helper-script path/import checks",
+  "fixes": [
+    "README installation now upgrades pip and explicitly installs packaging==24.2 required by DGL.",
+    "Git ignore rules now include the six current supervision/context CSVs and optional embedding helper scripts.",
+    "Historical comparison tools require explicit legacy source paths; optional HLP provenance inputs replace machine-local assumptions.",
+    "ESM conversion accepts input/output directories, filters .pt inputs, and runs only through its main entrypoint.",
+    "NTv2 helper parser/imports and dotted-directory output paths are repaired, and input enumeration filters FASTA files."
+  ],
+  "verification": {
+    "clean_environment": {
+      "modules": 30,
+      "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.2",
+        "scipy": "1.14.0",
+        "sklearn": "1.6.0",
+        "torch": "2.6.0+cpu",
+        "xgboost": "2.1.4",
+        "dgl": "1.1.3",
+        "packaging": "24.2"
+      },
+      "source_packages_imported": 6,
+      "total_source_modules_imported": 36
+    },
+    "readme": {
+      "documents": 6,
+      "local_links": 18,
+      "anchors": 6,
+      "images": 2,
+      "fenced_model_commands": 37,
+      "inline_model_commands": 9,
+      "checked_default_input_paths": 132,
+      "intentional_placeholders": [
+        "calibration.csv",
+        "calibration_context.csv",
+        "context.csv",
+        "queries.csv"
+      ],
+      "generated_input_paths": [
+        "results/HLP/HLP.pth",
+        "results/HLP/HLP_projection_matrices.pth",
+        "results/MLP/MLP.pth",
+        "results/SVM/SVM.pkl",
+        "results/XGBoost/XGBoost.json",
+        "results/ensemble/metalearner.pickle"
+      ],
+      "errors": [],
+      "help_invocations": 32
+    },
+    "imports": {
+      "src_modules_imported": 36,
+      "python_files_parsed": 41,
+      "entrypoints": 17,
+      "help_invocations": 68,
+      "failures": []
+    },
+    "python_files_parsed_after_helper_fixes": 43,
+    "unit_tests": {
+      "passed": 16,
+      "skipped": 0,
+      "failed": 0
+    },
+    "embedding_helper_checks": "Both help commands work without optional packages; synthetic ESM conversion and stubbed NTv2 path/filter checks pass.",
+    "released_models": {
+      "MLP": {
+        "metrics": {
+          "Accuracy": 0.7433155080213903,
+          "Precision": 0.7199259716224553,
+          "Recall": 0.7754152823920266,
+          "F1": 0.746641074856046,
+          "MacroF1": 0.7400553337951669,
+          "MCC": 0.4886472066055708,
+          "AUROC": 0.8212598309336905,
+          "AVP": 0.8120767951304093
+        },
+        "seconds": 3.86,
+        "comparison_to_verified_predictions": {
+          "reference": "results/implementation_comparison/MLP/new_predictions.csv",
+          "rows": 6171,
+          "pathogens": 18,
+          "order_identical": true,
+          "changed_classifications": 0,
+          "maximum_probability_difference": 0.0
+        }
+      },
+      "XGBoost": {
+        "metrics": {
+          "Accuracy": 0.7642197374817695,
+          "Precision": 0.761344537815126,
+          "Recall": 0.7524916943521595,
+          "F1": 0.7568922305764411,
+          "MacroF1": 0.7445467240511477,
+          "MCC": 0.528059913031534,
+          "AUROC": 0.8485056139978413,
+          "AVP": 0.846786563834447
+        },
+        "seconds": 4.43,
+        "comparison_to_verified_predictions": {
+          "reference": "results/implementation_comparison/XGBoost/new_predictions.csv",
+          "rows": 6171,
+          "pathogens": 18,
+          "order_identical": true,
+          "changed_classifications": 0,
+          "maximum_probability_difference": 0.0
+        }
+      },
+      "SVM": {
+        "metrics": {
+          "Accuracy": 0.7099335602009399,
+          "Precision": 0.7214960058097313,
+          "Recall": 0.6601328903654485,
+          "F1": 0.6894517696044413,
+          "MacroF1": 0.6881762958792922,
+          "MCC": 0.4197930065912702,
+          "AUROC": 0.7791215824926088,
+          "AVP": 0.7710319233809939
+        },
+        "seconds": 232.8,
+        "comparison_to_verified_predictions": {
+          "reference": "results/implementation_comparison/SVM/new_predictions.csv",
+          "rows": 6171,
+          "pathogens": 18,
+          "order_identical": true,
+          "changed_classifications": 0,
+          "maximum_probability_difference": 0.0
+        }
+      },
+      "HLP": {
+        "metrics": {
+          "Accuracy": 0.7356992383730352,
+          "Precision": 0.690522243713733,
+          "Recall": 0.8302325581395349,
+          "F1": 0.7539598732840549,
+          "MacroF1": 0.755077624558034,
+          "MCC": 0.4830472651230651,
+          "AUROC": 0.8244828742323648,
+          "AVP": 0.8092370464073739
+        },
+        "seconds": 4.6,
+        "comparison_to_verified_predictions": {
+          "reference": "results/implementation_comparison/HLP/new_predictions.csv",
+          "rows": 6171,
+          "pathogens": 18,
+          "order_identical": true,
+          "changed_classifications": 0,
+          "maximum_probability_difference": 0.0
+        }
+      },
+      "ensemble": {
+        "metrics": {
+          "Accuracy": 0.7791281801976989,
+          "Precision": 0.7860368183397013,
+          "Recall": 0.751827242524917,
+          "F1": 0.7685515367634573,
+          "MacroF1": 0.7597624066449028,
+          "MCC": 0.5580365898809198,
+          "AUROC": 0.8643847724709682,
+          "AVP": 0.8634094962646854
+        },
+        "seconds": 8.33,
+        "comparison_to_verified_predictions": {
+          "reference": "results/ensemble_verification/released_test_predictions.csv",
+          "rows": 6171,
+          "pathogens": 18,
+          "order_identical": true,
+          "changed_classifications": 0,
+          "maximum_probability_difference": 0.0
+        }
+      }
+    },
+    "all_full_test_macro_f1_scores_match_verified_results": true,
+    "changed_classifications_across_all_five_predictors": 0
+  },
+  "limits": [
+    "Actual NTv2 model download/inference was not run.",
+    "GPU execution and recreation of the legacy research-environment YAML were not tested.",
+    "Weight distribution was explicitly deferred by the user; no weights were packaged or published.",
+    "Changes remain uncommitted; no source-control staging or publication was performed."
+  ],
+  "supporting_reports": [
+    "assets.json",
+    "released_models.json",
+    "clean_environment.json",
+    "unittest.log"
+  ]
+}

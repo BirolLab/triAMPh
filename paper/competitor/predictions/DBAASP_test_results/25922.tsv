@@ -1,0 +1,332 @@
+ID	Strain Type	Class	Predictive value
+dbAMP_15971	Escherichia coli ATCC 25922	Active	1
+dbAMP_10405	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16203	Escherichia coli ATCC 25922	Active	1
+dbAMP_16199	Escherichia coli ATCC 25922	Active	1
+dbAMP_16197	Escherichia coli ATCC 25922	Active	1
+dbAMP_15992	Escherichia coli ATCC 25922	Not Active	0.689
+dbAMP_16191	Escherichia coli ATCC 25922	Active	1
+dbAMP_16188	Escherichia coli ATCC 25922	Active	0.965
+DRAMP02272	Escherichia coli ATCC 25922	Active	0.997
+dbAMP_21040	Escherichia coli ATCC 25922	Not Active	0.978
+14206.0	Escherichia coli ATCC 25922	Not Active	0.894
+dbAMP_19289	Escherichia coli ATCC 25922	Active	1
+dbAMP_19304	Escherichia coli ATCC 25922	Active	1
+dbAMP_19310	Escherichia coli ATCC 25922	Active	1
+dbAMP_19311	Escherichia coli ATCC 25922	Active	1
+dbAMP_19330	Escherichia coli ATCC 25922	Active	1
+14036.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_19578	Escherichia coli ATCC 25922	Active	1
+dbAMP_19585	Escherichia coli ATCC 25922	Active	1
+dbAMP_20785	Escherichia coli ATCC 25922	Active	1
+dbAMP_20381	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20334	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20314	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20311	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19754	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19705	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20872	Escherichia coli ATCC 25922	Not Active	0.98
+dbAMP_19542	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16231	Escherichia coli ATCC 25922	Active	1
+dbAMP_16224	Escherichia coli ATCC 25922	Active	1
+19842.0	Escherichia coli ATCC 25922	Not Active	0.978
+18329.0	Escherichia coli ATCC 25922	Active	1
+18209.0	Escherichia coli ATCC 25922	Not Active	1
+17814.0	Escherichia coli ATCC 25922	Not Active	0.587
+dbAMP_16010	Escherichia coli ATCC 25922	Active	1
+dbAMP_33680	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_31770	Escherichia coli ATCC 25922	Not Active	0.999
+17240.0	Escherichia coli ATCC 25922	Active	0.793
+dbAMP_21234	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16226	Escherichia coli ATCC 25922	Active	1
+dbAMP_18065	Escherichia coli ATCC 25922	Active	1
+dbAMP_18173	Escherichia coli ATCC 25922	Active	1
+dbAMP_18234	Escherichia coli ATCC 25922	Active	1
+dbAMP_18377	Escherichia coli ATCC 25922	Active	0.92
+dbAMP_16289	Escherichia coli ATCC 25922	Active	1
+dbAMP_21118	Escherichia coli ATCC 25922	Not Active	0.994
+dbAMP_16223	Escherichia coli ATCC 25922	Active	1
+dbAMP_18156	Escherichia coli ATCC 25922	Active	1
+3081.0	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20287	Escherichia coli ATCC 25922	Active	1
+dbAMP_33100	Escherichia coli ATCC 25922	Active	1
+dbAMP_32947	Escherichia coli ATCC 25922	Active	1
+18822.0	Escherichia coli ATCC 25922	Active	0.831
+dbAMP_31689	Escherichia coli ATCC 25922	Active	0.995
+dbAMP_18146	Escherichia coli ATCC 25922	Not Active	0.997
+19467.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_32079	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_31647	Escherichia coli ATCC 25922	Active	1
+dbAMP_20336	Escherichia coli ATCC 25922	Active	1
+dbAMP_20867	Escherichia coli ATCC 25922	Active	1
+dbAMP_19099	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_21025	Escherichia coli ATCC 25922	Active	1
+dbAMP_21043	Escherichia coli ATCC 25922	Active	1
+dbAMP_19098	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19096	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19089	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19088	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_19085	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_11047	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_18174	Escherichia coli ATCC 25922	Not Active	1
+17255.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_31644	Escherichia coli ATCC 25922	Active	1
+dbAMP_21129	Escherichia coli ATCC 25922	Active	1
+dbAMP_21940	Escherichia coli ATCC 25922	Active	1
+dbAMP_21943	Escherichia coli ATCC 25922	Active	1
+3359.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_02578	Escherichia coli ATCC 25922	Active	1
+dbAMP_14897	Escherichia coli ATCC 25922	Active	1
+dbAMP_02236	Escherichia coli ATCC 25922	Not Active	0.993
+21942.0	Escherichia coli ATCC 25922	Active	1
+21661.0	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_21933	Escherichia coli ATCC 25922	Active	1
+21645.0	Escherichia coli ATCC 25922	Active	0.57
+dbAMP_03453	Escherichia coli ATCC 25922	Active	1
+DRAMP02125	Escherichia coli ATCC 25922	Not Active	0.864
+dbAMP_10412	Escherichia coli ATCC 25922	Active	1
+dbAMP_15763	Escherichia coli ATCC 25922	Active	1
+20938.0	Escherichia coli ATCC 25922	Active	0.779
+20935.0	Escherichia coli ATCC 25922	Active	0.884
+dbAMP_22887	Escherichia coli ATCC 25922	Active	1
+21162.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_01694	Escherichia coli ATCC 25922	Active	1
+dbAMP_14728	Escherichia coli ATCC 25922	Active	1
+dbAMP_22781	Escherichia coli ATCC 25922	Active	1
+491.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_00372	Escherichia coli ATCC 25922	Active	1
+dbAMP_02988	Escherichia coli ATCC 25922	Active	1
+dbAMP_14847	Escherichia coli ATCC 25922	Active	1
+dbAMP_25158	Escherichia coli ATCC 25922	Active	1
+1052.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_10441	Escherichia coli ATCC 25922	Active	1
+DRAMP03036	Escherichia coli ATCC 25922	Active	1
+dbAMP_04317	Escherichia coli ATCC 25922	Active	0.527
+dbAMP_04961	Escherichia coli ATCC 25922	Active	0.734
+dbAMP_11786	Escherichia coli ATCC 25922	Active	1
+dbAMP_04820	Escherichia coli ATCC 25922	Active	1
+dbAMP_24956	Escherichia coli ATCC 25922	Active	1
+dbAMP_25011	Escherichia coli ATCC 25922	Active	1
+20596.0	Escherichia coli ATCC 25922	Active	1
+19855.0	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_16174	Escherichia coli ATCC 25922	Active	1
+dbAMP_25224	Escherichia coli ATCC 25922	Active	1
+dbAMP_25402	Escherichia coli ATCC 25922	Active	1
+dbAMP_25416	Escherichia coli ATCC 25922	Active	1
+dbAMP_03061	Escherichia coli ATCC 25922	Not Active	1
+19853.0	Escherichia coli ATCC 25922	Not Active	0.637
+dbAMP_15871	Escherichia coli ATCC 25922	Active	1
+dbAMP_27070	Escherichia coli ATCC 25922	Active	1
+20609.0	Escherichia coli ATCC 25922	Not Active	0.713
+dbAMP_34037	Escherichia coli ATCC 25922	Active	1
+6203.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_03037	Escherichia coli ATCC 25922	Active	1
+dbAMP_23714	Escherichia coli ATCC 25922	Active	1
+7010.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_23962	Escherichia coli ATCC 25922	Active	1
+dbAMP_24059	Escherichia coli ATCC 25922	Active	1
+DRAMP20994	Escherichia coli ATCC 25922	Active	1
+dbAMP_24238	Escherichia coli ATCC 25922	Active	1
+dbAMP_24295	Escherichia coli ATCC 25922	Active	1
+dbAMP_16034	Escherichia coli ATCC 25922	Active	1
+dbAMP_34038	Escherichia coli ATCC 25922	Active	0.999
+19468.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_33838	Escherichia coli ATCC 25922	Active	1
+9204.0	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02054	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22894	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22646	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22642	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_22639	Escherichia coli ATCC 25922	Not Active	0.987
+dbAMP_04488	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22496	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22416	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02910	Escherichia coli ATCC 25922	Active	1
+dbAMP_11034	Escherichia coli ATCC 25922	Active	1
+dbAMP_24056	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24070	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24221	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_25151	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_27569	Escherichia coli ATCC 25922	Not Active	1
+19576.0	Escherichia coli ATCC 25922	Active	0.93
+dbAMP_24763	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24602	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24386	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16080	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24319	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24314	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24072	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_04758	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_14808	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_09683	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_04765	Escherichia coli ATCC 25922	Not Active	1
+1043.0	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02305	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_22165	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_25216	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_28776	Escherichia coli ATCC 25922	Not Active	1
+20933.0	Escherichia coli ATCC 25922	Active	1
+21049.0	Escherichia coli ATCC 25922	Active	1
+21309.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_16740	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_15828	Escherichia coli ATCC 25922	Active	1
+21700.0	Escherichia coli ATCC 25922	Active	1
+22019.0	Escherichia coli ATCC 25922	Active	0.996
+dbAMP_17975	Escherichia coli ATCC 25922	Not Active	1
+22311.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_16741	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_10582	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_17129	Escherichia coli ATCC 25922	Not Active	1
+22313.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_17798	Escherichia coli ATCC 25922	Not Active	0.949
+dbAMP_34044	Escherichia coli ATCC 25922	Active	1
+21311.0	Escherichia coli ATCC 25922	Active	0.996
+20265.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_16710	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16612	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_16505	Escherichia coli ATCC 25922	Not Active	1
+19636.0	Escherichia coli ATCC 25922	Active	0.971
+dbAMP_16392	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_18136	Escherichia coli ATCC 25922	Not Active	0.998
+20152.0	Escherichia coli ATCC 25922	Active	1
+19888.0	Escherichia coli ATCC 25922	Active	1
+20266.0	Escherichia coli ATCC 25922	Active	1
+19647.0	Escherichia coli ATCC 25922	Not Active	0.836
+20599.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_02295	Escherichia coli ATCC 25922	Not Active	1
+20268.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_17464	Escherichia coli ATCC 25922	Active	0.773
+dbAMP_17476	Escherichia coli ATCC 25922	Active	0.676
+dbAMP_27518	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_10668	Escherichia coli ATCC 25922	Active	1
+dbAMP_02812	Escherichia coli ATCC 25922	Not Active	0.996
+dbAMP_03064	Escherichia coli ATCC 25922	Not Active	0.834
+dbAMP_11794	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02659	Escherichia coli ATCC 25922	Not Active	0.949
+dbAMP_02666	Escherichia coli ATCC 25922	Not Active	0.993
+dbAMP_18468	Escherichia coli ATCC 25922	Active	0.948
+dbAMP_18969	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20248	Escherichia coli ATCC 25922	Not Active	0.99
+dbAMP_19867	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24637	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20453	Escherichia coli ATCC 25922	Active	0.774
+dbAMP_20516	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_20750	Escherichia coli ATCC 25922	Active	1
+dbAMP_20751	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_21137	Escherichia coli ATCC 25922	Not Active	0.606
+dbAMP_22985	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23106	Escherichia coli ATCC 25922	Not Active	0.605
+dbAMP_23273	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23803	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23814	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23815	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23835	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_23900	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_24038	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_25169	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_25170	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_25175	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_32440	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_32620	Escherichia coli ATCC 25922	Active	0.839
+dbAMP_33949	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_32113	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_32109	Escherichia coli ATCC 25922	Not Active	0.998
+dbAMP_32110	Escherichia coli ATCC 25922	Not Active	0.992
+dbAMP_34111	Escherichia coli ATCC 25922	Active	0.863
+dbAMP_34110	Escherichia coli ATCC 25922	Not Active	0.62
+dbAMP_25116	Escherichia coli ATCC 25922	Active	1
+dbAMP_24817	Escherichia coli ATCC 25922	Active	1
+dbAMP_23288	Escherichia coli ATCC 25922	Active	1
+dbAMP_23266	Escherichia coli ATCC 25922	Active	1
+dbAMP_22981	Escherichia coli ATCC 25922	Active	1
+dbAMP_25426	Escherichia coli ATCC 25922	Active	1
+dbAMP_27180	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_33641	Escherichia coli ATCC 25922	Active	0.999
+dbAMP_33640	Escherichia coli ATCC 25922	Active	0.999
+dbAMP_32544	Escherichia coli ATCC 25922	Active	1
+dbAMP_32316	Escherichia coli ATCC 25922	Active	0.997
+dbAMP_31629	Escherichia coli ATCC 25922	Active	1
+dbAMP_27653	Escherichia coli ATCC 25922	Active	1
+dbAMP_32543	Escherichia coli ATCC 25922	Active	1
+18157.0	Escherichia coli ATCC 25922	Active	0.992
+17723.0	Escherichia coli ATCC 25922	Active	0.778
+17721.0	Escherichia coli ATCC 25922	Active	0.999
+17237.0	Escherichia coli ATCC 25922	Not Active	0.992
+17226.0	Escherichia coli ATCC 25922	Not Active	0.652
+dbAMP_20918	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_19864	Escherichia coli ATCC 25922	Active	1
+dbAMP_19827	Escherichia coli ATCC 25922	Active	1
+dbAMP_19795	Escherichia coli ATCC 25922	Active	1
+dbAMP_19785	Escherichia coli ATCC 25922	Active	1
+19354.0	Escherichia coli ATCC 25922	Active	0.994
+dbAMP_19783	Escherichia coli ATCC 25922	Active	1
+20011.0	Escherichia coli ATCC 25922	Active	1
+20567.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_02171	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02082	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_01927	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_00391	Escherichia coli ATCC 25922	Active	1
+22220.0	Escherichia coli ATCC 25922	Active	1
+21980.0	Escherichia coli ATCC 25922	Active	0.998
+21617.0	Escherichia coli ATCC 25922	Active	1
+20786.0	Escherichia coli ATCC 25922	Active	0.987
+dbAMP_03467	Escherichia coli ATCC 25922	Not Active	0.81
+dbAMP_19738	Escherichia coli ATCC 25922	Active	1
+dbAMP_15783	Escherichia coli ATCC 25922	Active	0.751
+dbAMP_15782	Escherichia coli ATCC 25922	Not Active	0.519
+dbAMP_10367	Escherichia coli ATCC 25922	Not Active	0.629
+dbAMP_03530	Escherichia coli ATCC 25922	Not Active	0.994
+2025.0	Escherichia coli ATCC 25922	Active	1
+dbAMP_04309	Escherichia coli ATCC 25922	Active	1
+dbAMP_19546	Escherichia coli ATCC 25922	Active	1
+dbAMP_16160	Escherichia coli ATCC 25922	Active	1
+dbAMP_16942	Escherichia coli ATCC 25922	Active	1
+dbAMP_03608	Escherichia coli ATCC 25922	Not Active	0.789
+dbAMP_11284	Escherichia coli ATCC 25922	Active	1
+dbAMP_19401	Escherichia coli ATCC 25922	Not Active	0.98
+dbAMP_14841	Escherichia coli ATCC 25922	Not Active	0.784
+dbAMP_14840	Escherichia coli ATCC 25922	Active	0.97
+734.0	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02603	Escherichia coli ATCC 25922	Not Active	0.994
+dbAMP_09995	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_03737	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_15005	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_03676	Escherichia coli ATCC 25922	Not Active	0.968
+dbAMP_02498	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02159	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_04314	Escherichia coli ATCC 25922	Active	1
+dbAMP_01959	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_04292	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_00441	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02141	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_02237	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_03741	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_05365	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_03482	Escherichia coli ATCC 25922	Not Active	1
+5951.0	Escherichia coli ATCC 25922	Not Active	0.994
+dbAMP_04647	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_04043	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_03575	Escherichia coli ATCC 25922	Not Active	0.957
+dbAMP_02161	Escherichia coli ATCC 25922	Not Active	0.999
+dbAMP_02093	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_17937	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_17800	Escherichia coli ATCC 25922	Not Active	0.744
+dbAMP_17727	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_17201	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_14748	Escherichia coli ATCC 25922	Not Active	1
+dbAMP_02092	Escherichia coli ATCC 25922	Not Active	1
+21929.0	Escherichia coli ATCC 25922	Active	0.881
+21925.0	Escherichia coli ATCC 25922	Not Active	0.547
+21176.0	Escherichia coli ATCC 25922	Active	0.999
+20573.0	Escherichia coli ATCC 25922	Active	1
+20569.0	Escherichia coli ATCC 25922	Active	1
+20378.0	Escherichia coli ATCC 25922	Not Active	0.645
+20365.0	Escherichia coli ATCC 25922	Active	0.991
+20363.0	Escherichia coli ATCC 25922	Not Active	0.997
+20361.0	Escherichia coli ATCC 25922	Not Active	0.997
+20335.0	Escherichia coli ATCC 25922	Not Active	1
+20323.0	Escherichia coli ATCC 25922	Not Active	1
+19889.0	Escherichia coli ATCC 25922	Not Active	0.998
+dbAMP_18029	Escherichia coli ATCC 25922	Not Active	1
+20333.0	Escherichia coli ATCC 25922	Not Active	0.997
+DRAMP04166	Escherichia coli ATCC 25922	Not Active	1

@@ -1,0 +1,15 @@
+species,rate,difference,simultaneous_low,simultaneous_high
+Acinetobacter baumannii,observed_positive_rate,0.02881060569,-0.08938755325,0.1470087646
+Acinetobacter baumannii,predicted_positive_rate,-0.09889904073,-0.2156498129,0.01785173146
+Enterococcus faecalis,observed_positive_rate,-0.06334841629,-0.1739922814,0.04729544884
+Enterococcus faecalis,predicted_positive_rate,-0.139948287,-0.2402085773,-0.03968799674
+Escherichia coli,observed_positive_rate,0.01734966515,-0.05451519114,0.08921452145
+Escherichia coli,predicted_positive_rate,-0.04194732642,-0.114476153,0.0305815002
+Klebsiella pneumoniae,observed_positive_rate,0.05691131498,-0.1015253227,0.2153479526
+Klebsiella pneumoniae,predicted_positive_rate,-0.07333333333,-0.2184629422,0.07179627558
+Pseudomonas aeruginosa,observed_positive_rate,0.08122036693,-0.07098374221,0.2334244761
+Pseudomonas aeruginosa,predicted_positive_rate,-0.06565656566,-0.2071336442,0.07582051291
+Salmonella enterica,observed_positive_rate,-0.002183669167,-0.1070706078,0.1027032695
+Salmonella enterica,predicted_positive_rate,-0.1256438059,-0.2299587465,-0.02132886529
+Staphylococcus aureus,observed_positive_rate,-0.2349498328,-0.3003002867,-0.1695993789
+Staphylococcus aureus,predicted_positive_rate,-0.0627090301,-0.1331968362,0.00777877604

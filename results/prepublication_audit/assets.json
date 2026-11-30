@@ -1,0 +1,322 @@
+{
+  "repository": "/projects/amp/triAMPh/triAMPh",
+  "checked_at_utc": "2026-11-29T18:30:41.527397+00:00",
+  "csv_identifier_loading": "Literal strings with pandas dtype={ID: str, Pathogens: str}, keep_default_na=False",
+  "csvs": {
+    "train_supervision": {
+      "path": "data/csvs/supervision_edges/train.csv",
+      "exists": true,
+      "size_bytes": 999232,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "0d16dfb06411c0e8f82bc121056fb89de37585d5ffbd33edea1e52c9a9838146",
+      "rows": 21895,
+      "unique_peptides": 7519,
+      "unique_pathogens": 18,
+      "positive_pairs": 10537,
+      "negative_pairs": 11358,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    },
+    "train_context": {
+      "path": "data/csvs/message_passing_edges/mp_train.csv",
+      "exists": true,
+      "size_bytes": 480634,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "8b7261e9008ddb033b77ce31d33dc7ab5190c603adb2813caf9f210d9346bc44",
+      "rows": 10536,
+      "unique_peptides": 5054,
+      "unique_pathogens": 18,
+      "positive_pairs": 10536,
+      "negative_pairs": 0,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    },
+    "validation_supervision": {
+      "path": "data/csvs/supervision_edges/validation.csv",
+      "exists": true,
+      "size_bytes": 139433,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "47962383d2a28d683068675ede96fe10ab6c00a4e97ba76e1271692a7839c3f5",
+      "rows": 3099,
+      "unique_peptides": 1089,
+      "unique_pathogens": 18,
+      "positive_pairs": 1488,
+      "negative_pairs": 1611,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    },
+    "validation_context": {
+      "path": "data/csvs/message_passing_edges/mp_validation.csv",
+      "exists": true,
+      "size_bytes": 67072,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "38795daa4544feb63680aee23710090d302977d572daf3b5262d2db56e391d20",
+      "rows": 1488,
+      "unique_peptides": 721,
+      "unique_pathogens": 18,
+      "positive_pairs": 1488,
+      "negative_pairs": 0,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    },
+    "test_supervision": {
+      "path": "data/csvs/supervision_edges/test.csv",
+      "exists": true,
+      "size_bytes": 279674,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "108b175f15587f6f90ac4b23a9dc6ca95d5d8c49ad24ea1c0e376cc763472ccb",
+      "rows": 6171,
+      "unique_peptides": 2142,
+      "unique_pathogens": 18,
+      "positive_pairs": 3010,
+      "negative_pairs": 3161,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    },
+    "test_context": {
+      "path": "data/csvs/message_passing_edges/mp_test.csv",
+      "exists": true,
+      "size_bytes": 136279,
+      "tracked": false,
+      "ignored": false,
+      "sha256": "548d22e954818239dabef91ff958dbe42fc14729cc5aa8819c5962573afe294c",
+      "rows": 3010,
+      "unique_peptides": 1431,
+      "unique_pathogens": 18,
+      "positive_pairs": 3010,
+      "negative_pairs": 0,
+      "duplicate_pairs": 0,
+      "empty_identifiers": 0
+    }
+  },
+  "embeddings": {
+    "peptide_embeddings": {
+      "directory": "data/peptide_embeddings",
+      "directory_exists": true,
+      "unique_referenced": 11741,
+      "expected_last_dimension": 1280,
+      "checked_finite_values": true,
+      "missing_files": [],
+      "invalid_files": [],
+      "required_untracked_files": [],
+      "referenced_file_bytes": 1164208768
+    },
+    "genome_embeddings": {
+      "directory": "data/genome_embeddings",
+      "directory_exists": true,
+      "unique_referenced": 18,
+      "expected_last_dimension": 512,
+      "checked_finite_values": true,
+      "missing_files": [],
+      "invalid_files": [],
+      "required_untracked_files": [],
+      "referenced_file_bytes": 37398784
+    }
+  },
+  "overlap_checks": {
+    "train_query_positive_context": {
+      "count": 0,
+      "pairs": []
+    },
+    "validation_query_positive_context": {
+      "count": 0,
+      "pairs": []
+    },
+    "test_query_positive_context": {
+      "count": 0,
+      "pairs": []
+    },
+    "train_validation_including_context": {
+      "shared_peptide_count": 0,
+      "shared_pair_count": 0,
+      "shared_peptides": [],
+      "shared_pairs": []
+    },
+    "train_test_including_context": {
+      "shared_peptide_count": 0,
+      "shared_pair_count": 0,
+      "shared_peptides": [],
+      "shared_pairs": []
+    },
+    "validation_test_including_context": {
+      "shared_peptide_count": 0,
+      "shared_pair_count": 0,
+      "shared_peptides": [],
+      "shared_pairs": []
+    }
+  },
+  "weights": {
+    "MLP": {
+      "path": "data/weights/MLP.pth",
+      "exists": true,
+      "size_bytes": 8622574,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/MLP.pth",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_2_lr_0.0001_45.pth",
+      "original_exists": true,
+      "selected_sha256": "a50a7413155ed77a08fb06353c5a0769f4b0d103dbe0c7131b3e74de998912fa",
+      "original_sha256": "a50a7413155ed77a08fb06353c5a0769f4b0d103dbe0c7131b3e74de998912fa",
+      "matches_original": true
+    },
+    "XGBoost": {
+      "path": "data/weights/XGBoost.json",
+      "exists": true,
+      "size_bytes": 76462674,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/XGBoost.json",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_n_est_1600_max_depth_12.json",
+      "original_exists": true,
+      "selected_sha256": "6353e8e38a6842993d26e5a73b9d05acde54417667f9b37e467294f6c1e40195",
+      "original_sha256": "6353e8e38a6842993d26e5a73b9d05acde54417667f9b37e467294f6c1e40195",
+      "matches_original": true
+    },
+    "SVM": {
+      "path": "data/weights/SVM.pkl",
+      "exists": true,
+      "size_bytes": 236502033,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/SVM.pkl",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_rbf_probabilities_enabled.pkl",
+      "original_exists": true,
+      "selected_sha256": "ac2ef9aab6c47b22daa9534e8db856cc941ec7bddb3692938623fa0596010b84",
+      "original_sha256": "ac2ef9aab6c47b22daa9534e8db856cc941ec7bddb3692938623fa0596010b84",
+      "matches_original": true
+    },
+    "HLP": {
+      "path": "data/weights/HLP.pth",
+      "exists": true,
+      "size_bytes": 2915970,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/HLP.pth",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/outputs/inductive/2025-11-28_18-47-50/weights/triAMPh_weight_778.pth",
+      "original_exists": true,
+      "selected_sha256": "86b103556e8100a8cb6ad437cbb2cd5b68daede25023b6c764b72b3516218f21",
+      "original_sha256": "86b103556e8100a8cb6ad437cbb2cd5b68daede25023b6c764b72b3516218f21",
+      "matches_original": true
+    },
+    "HLP_projector": {
+      "path": "data/weights/HLP_projection_matrices.pth",
+      "exists": true,
+      "size_bytes": 1839288,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/HLP_projection_matrices.pth",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/outputs/inductive/2025-11-28_18-47-50/weights/projector_weight_778.pth",
+      "original_exists": true,
+      "selected_sha256": "221169802022925dabe72415db2fa5166fa28b31203d65cc05d7b6e06a1f5ebc",
+      "original_sha256": "221169802022925dabe72415db2fa5166fa28b31203d65cc05d7b6e06a1f5ebc",
+      "matches_original": true
+    },
+    "meta_learner": {
+      "path": "data/weights/metalearner.pickle",
+      "exists": true,
+      "size_bytes": 744,
+      "tracked": false,
+      "ignored": true,
+      "selected_absolute_path": "/projects/amp/triAMPh/triAMPh/data/weights/metalearner.pickle",
+      "original_source_path": "/projects/amp/triAMPh/thesis_extended/baselines/plots/inductive_metalearner_xgboost+mlp+han_log_res.pickle",
+      "original_exists": true,
+      "selected_sha256": "93c408c6874853d52eee009dec431c02cec68754ae81e3dc1ffabadac19d62e3",
+      "original_sha256": "93c408c6874853d52eee009dec431c02cec68754ae81e3dc1ffabadac19d62e3",
+      "matches_original": true
+    }
+  },
+  "required_file_checks": [
+    {
+      "path": "data/csvs/supervision_edges/train.csv",
+      "exists": true,
+      "size_bytes": 999232,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/csvs/message_passing_edges/mp_train.csv",
+      "exists": true,
+      "size_bytes": 480634,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/csvs/supervision_edges/validation.csv",
+      "exists": true,
+      "size_bytes": 139433,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/csvs/message_passing_edges/mp_validation.csv",
+      "exists": true,
+      "size_bytes": 67072,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/csvs/supervision_edges/test.csv",
+      "exists": true,
+      "size_bytes": 279674,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/csvs/message_passing_edges/mp_test.csv",
+      "exists": true,
+      "size_bytes": 136279,
+      "tracked": false,
+      "ignored": false
+    },
+    {
+      "path": "data/weights/MLP.pth",
+      "exists": true,
+      "size_bytes": 8622574,
+      "tracked": false,
+      "ignored": true
+    },
+    {
+      "path": "data/weights/XGBoost.json",
+      "exists": true,
+      "size_bytes": 76462674,
+      "tracked": false,
+      "ignored": true
+    },
+    {
+      "path": "data/weights/SVM.pkl",
+      "exists": true,
+      "size_bytes": 236502033,
+      "tracked": false,
+      "ignored": true
+    },
+    {
+      "path": "data/weights/HLP.pth",
+      "exists": true,
+      "size_bytes": 2915970,
+      "tracked": false,
+      "ignored": true
+    },
+    {
+      "path": "data/weights/HLP_projection_matrices.pth",
+      "exists": true,
+      "size_bytes": 1839288,
+      "tracked": false,
+      "ignored": true
+    },
+    {
+      "path": "data/weights/metalearner.pickle",
+      "exists": true,
+      "size_bytes": 744,
+      "tracked": false,
+      "ignored": true
+    }
+  ],
+  "all_required_files_exist": true,
+  "all_referenced_embeddings_valid": true,
+  "all_checkpoints_match_original_sources": true
+}

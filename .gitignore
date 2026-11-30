@@ -1,0 +1,5 @@
+paper
+data/csvs/negative_inhouse.csv
+data/csvs/positive_inhouse.csv
+data/csvs/inhouse_raw.csv
+data/weights/SVM.pkl

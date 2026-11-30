@@ -1,0 +1,32 @@
+{
+  "MLP": {
+    "selected_file": "/projects/amp/triAMPh/triAMPh/data/weights/MLP.pth",
+    "original_file": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_2_lr_0.0001_45.pth",
+    "sha256": "a50a7413155ed77a08fb06353c5a0769f4b0d103dbe0c7131b3e74de998912fa",
+    "matches_original": true
+  },
+  "XGBoost": {
+    "selected_file": "/projects/amp/triAMPh/triAMPh/data/weights/XGBoost.json",
+    "original_file": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_n_est_1600_max_depth_12.json",
+    "sha256": "6353e8e38a6842993d26e5a73b9d05acde54417667f9b37e467294f6c1e40195",
+    "matches_original": true
+  },
+  "SVM": {
+    "selected_file": "/projects/amp/triAMPh/triAMPh/data/weights/SVM.pkl",
+    "original_file": "/projects/amp/triAMPh/thesis_extended/baselines/weights/inductive_rbf_probabilities_enabled.pkl",
+    "sha256": "ac2ef9aab6c47b22daa9534e8db856cc941ec7bddb3692938623fa0596010b84",
+    "matches_original": true
+  },
+  "HLP": {
+    "selected_file": "/projects/amp/triAMPh/triAMPh/data/weights/HLP.pth",
+    "original_file": "/projects/amp/triAMPh/thesis_extended/outputs/inductive/2025-11-28_18-47-50/weights/triAMPh_weight_778.pth",
+    "sha256": "86b103556e8100a8cb6ad437cbb2cd5b68daede25023b6c764b72b3516218f21",
+    "matches_original": true
+  },
+  "HLP_projector": {
+    "selected_file": "/projects/amp/triAMPh/triAMPh/data/weights/HLP_projection_matrices.pth",
+    "original_file": "/projects/amp/triAMPh/thesis_extended/outputs/inductive/2025-11-28_18-47-50/weights/projector_weight_778.pth",
+    "sha256": "221169802022925dabe72415db2fa5166fa28b31203d65cc05d7b6e06a1f5ebc",
+    "matches_original": true
+  }
+}

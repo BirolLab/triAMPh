@@ -1,0 +1,114 @@
+{
+  "python": "/tmp/triamph-release-env-wxqkrllb/bin/python",
+  "models": {
+    "MLP": {
+      "metrics": {
+        "Accuracy": 0.7433155080213903,
+        "Precision": 0.7199259716224553,
+        "Recall": 0.7754152823920266,
+        "F1": 0.746641074856046,
+        "MacroF1": 0.7400553337951669,
+        "MCC": 0.4886472066055708,
+        "AUROC": 0.8212598309336905,
+        "AVP": 0.8120767951304093
+      },
+      "seconds": 3.86,
+      "comparison_to_verified_predictions": {
+        "reference": "results/implementation_comparison/MLP/new_predictions.csv",
+        "rows": 6171,
+        "pathogens": 18,
+        "order_identical": true,
+        "changed_classifications": 0,
+        "maximum_probability_difference": 0.0
+      }
+    },
+    "XGBoost": {
+      "metrics": {
+        "Accuracy": 0.7642197374817695,
+        "Precision": 0.761344537815126,
+        "Recall": 0.7524916943521595,
+        "F1": 0.7568922305764411,
+        "MacroF1": 0.7445467240511477,
+        "MCC": 0.528059913031534,
+        "AUROC": 0.8485056139978413,
+        "AVP": 0.846786563834447
+      },
+      "seconds": 4.43,
+      "comparison_to_verified_predictions": {
+        "reference": "results/implementation_comparison/XGBoost/new_predictions.csv",
+        "rows": 6171,
+        "pathogens": 18,
+        "order_identical": true,
+        "changed_classifications": 0,
+        "maximum_probability_difference": 0.0
+      }
+    },
+    "SVM": {
+      "metrics": {
+        "Accuracy": 0.7099335602009399,
+        "Precision": 0.7214960058097313,
+        "Recall": 0.6601328903654485,
+        "F1": 0.6894517696044413,
+        "MacroF1": 0.6881762958792922,
+        "MCC": 0.4197930065912702,
+        "AUROC": 0.7791215824926088,
+        "AVP": 0.7710319233809939
+      },
+      "seconds": 232.8,
+      "comparison_to_verified_predictions": {
+        "reference": "results/implementation_comparison/SVM/new_predictions.csv",
+        "rows": 6171,
+        "pathogens": 18,
+        "order_identical": true,
+        "changed_classifications": 0,
+        "maximum_probability_difference": 0.0
+      }
+    },
+    "HLP": {
+      "metrics": {
+        "Accuracy": 0.7356992383730352,
+        "Precision": 0.690522243713733,
+        "Recall": 0.8302325581395349,
+        "F1": 0.7539598732840549,
+        "MacroF1": 0.755077624558034,
+        "MCC": 0.4830472651230651,
+        "AUROC": 0.8244828742323648,
+        "AVP": 0.8092370464073739
+      },
+      "seconds": 4.6,
+      "comparison_to_verified_predictions": {
+        "reference": "results/implementation_comparison/HLP/new_predictions.csv",
+        "rows": 6171,
+        "pathogens": 18,
+        "order_identical": true,
+        "changed_classifications": 0,
+        "maximum_probability_difference": 0.0
+      }
+    },
+    "ensemble": {
+      "metrics": {
+        "Accuracy": 0.7791281801976989,
+        "Precision": 0.7860368183397013,
+        "Recall": 0.751827242524917,
+        "F1": 0.7685515367634573,
+        "MacroF1": 0.7597624066449028,
+        "MCC": 0.5580365898809198,
+        "AUROC": 0.8643847724709682,
+        "AVP": 0.8634094962646854
+      },
+      "seconds": 8.33,
+      "comparison_to_verified_predictions": {
+        "reference": "results/ensemble_verification/released_test_predictions.csv",
+        "rows": 6171,
+        "pathogens": 18,
+        "order_identical": true,
+        "changed_classifications": 0,
+        "maximum_probability_difference": 0.0
+      }
+    }
+  },
+  "unittest": {
+    "passed": 16,
+    "skipped": 0
+  }
+}
